@@ -138,8 +138,8 @@
             "cells": {
               "9": {
                 "src": "assets/native-aa5c360872d6e5a66516bff73ccf59cafd5aad24da2baf1a5782f27fd0cc0b9f.jpg",
-                "zoom": 1.6798561151079137,
-                "pan_x": -0.6891617952194878,
+                "zoom": 1.7302158273381294,
+                "pan_x": -0.6663795871130583,
                 "pan_y": -1
               },
               "6": {
@@ -229,7 +229,7 @@
             },
             "gallery_auto": true,
             "color": "#221b19",
-            "outline": "#2c172a",
+            "outline": "#ffb736",
             "outline_width": 5,
             "outline_opacity": 1,
             "background_saturation": 0,
@@ -253,9 +253,9 @@
             "rotation": 0,
             "opacity": 0.8358778625954199,
             "hidden": false,
-            "blend": "color",
+            "blend": "overlay",
             "effects": {},
-            "color": "#2c172a",
+            "color": "#ffb736",
             "palette_filter": true
           },
           {
@@ -287,7 +287,7 @@
             "hidden": false,
             "blend": "normal",
             "effects": {},
-            "color": "#2c172a",
+            "color": "#ffb736",
             "cover_role": "plate"
           },
           {
@@ -324,7 +324,7 @@
             "hidden": false,
             "blend": "normal",
             "effects": {},
-            "color": "#e5cac3",
+            "color": "#cb0613",
             "cover_role": "line"
           }
         ],
@@ -360,7 +360,7 @@
     ],
     "active_palette": "Основной"
   },
-  "savedAt": "2026-12-01T20:11:28.812852+00:00",
+  "savedAt": "2026-12-01T20:12:18.951040+00:00",
   "schemaVersion": 1,
   "workspaces": [
     {
