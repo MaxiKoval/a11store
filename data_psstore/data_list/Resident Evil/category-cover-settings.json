@@ -1,0 +1,353 @@
+{
+  "nativeProject": {
+    "schema": "a11-native-graphics",
+    "version": 1,
+    "active": 0,
+    "variants": [],
+    "gallery": [
+      {
+        "name": "Resident Evil Revelations 2 Deluxe Edition",
+        "src": "assets/native-6849e7af11ce563fc1fd04e20a386293e0439199265cd7b63f48ccfa9d848af6.jpg",
+        "game_id": "CUSA00804",
+        "popularity": 871.0,
+        "card_id": "RADI15506"
+      },
+      {
+        "name": "Resident Evil 4",
+        "src": "assets/native-d78e9a9bdfd92d8723dd68b97489c43054328ec5f8dcb175887af080fefb6e31.jpg",
+        "game_id": "PPSA07412",
+        "popularity": 869.0,
+        "card_id": "RADI00001"
+      },
+      {
+        "name": "RESIDENT EVIL 2",
+        "src": "assets/native-cc9ac51fc28f729781e0539cb28ce1f01523a34e90acb2e793efd42b6e0a1088.jpg",
+        "game_id": "PPSA04289",
+        "popularity": 849.0,
+        "card_id": "RADI00006"
+      },
+      {
+        "name": "Resident Evil Requiem",
+        "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+        "game_id": "PPSA31246",
+        "popularity": 839.0,
+        "card_id": "RADI03210"
+      },
+      {
+        "name": "RESIDENT EVIL 3",
+        "src": "assets/native-d1105ee671b205bf41ac5873871373922b3f6832e6f6cccf25ff6c9033751137.jpg",
+        "game_id": "PPSA03953",
+        "popularity": 824.0,
+        "card_id": "RADI00015"
+      },
+      {
+        "name": "Resident Evil Village",
+        "src": "assets/native-6e508b972c7d09a72d128fc488bb0ae81187e34b49fa8de92716a21e5302a1ca.jpg",
+        "game_id": "PPSA01557",
+        "popularity": 812.0,
+        "card_id": "RADI00014"
+      },
+      {
+        "name": "Resident Evil 7 Biohazard",
+        "src": "assets/native-2f16a8e234a4624c5b7b06d5f1ae4bf486c5efb43ef94b5930a257ed414d7d69.jpg",
+        "game_id": "PPSA04401",
+        "popularity": 807.0,
+        "card_id": "RADI01538"
+      },
+      {
+        "name": "resident evil 4 (2005)",
+        "src": "assets/native-7e97ea7106f75b347262ac1bdb9ea81e91c8ac43ffd700bf9cdaa23137e336eb.jpg",
+        "game_id": "CUSA04704",
+        "popularity": 784.0,
+        "card_id": "RADI00543"
+      },
+      {
+        "name": "RESIDENT EVIL 5",
+        "src": "assets/native-447c4be6e55be7df15e78ec7c2fb99fe265563e3baab6fe4739219b8ac479342.jpg",
+        "game_id": "CUSA04284",
+        "popularity": 762.0,
+        "card_id": "RADI00122"
+      },
+      {
+        "name": "Resident Evil: Deluxe Origins Bundle",
+        "src": "assets/native-15f2725a82a47d634c326f2a86155afdb3e8fbf3893ad6099286412bfb4ae409.jpg",
+        "game_id": "CUSA01815",
+        "popularity": 731.0,
+        "card_id": "RADI15196"
+      },
+      {
+        "name": "RESIDENT EVIL REVELATIONS",
+        "src": "assets/native-fe206c9d4a2f29a82a8cbb15a40e3979c38ae074a5026044d397edd0f4ce9d05.jpg",
+        "game_id": "CUSA06212",
+        "popularity": 682.0,
+        "card_id": "RADI15183"
+      },
+      {
+        "name": "Resident Evil Code: Veronica X",
+        "src": "assets/native-c9901a640186a3f9817e4aeee94d6bfc8387a8a1e5524b6b27e952329a5ed382.jpg",
+        "game_id": "CUSA07343",
+        "popularity": 673.0,
+        "card_id": "RADI00926"
+      }
+    ],
+    "workspace": "#444444",
+    "canvases": [
+      {
+        "id": "cover-1",
+        "name": "Соты",
+        "width": 1600,
+        "height": 1600,
+        "background": "#362727",
+        "layers": [
+          {
+            "id": "fd6457b097b0",
+            "kind": "hex",
+            "name": "Соты",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 65,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "layout": "database",
+            "cell_width": 307.69,
+            "cells": {
+              "9": {
+                "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": -0.99325
+              },
+              "6": {
+                "src": "assets/native-d78e9a9bdfd92d8723dd68b97489c43054328ec5f8dcb175887af080fefb6e31.jpg",
+                "zoom": 2.18287,
+                "pan_x": -1,
+                "pan_y": -0.9316533756807115
+              },
+              "14": {
+                "src": "assets/native-d1105ee671b205bf41ac5873871373922b3f6832e6f6cccf25ff6c9033751137.jpg",
+                "zoom": 1.97993,
+                "pan_x": -0.19016577435034482,
+                "pan_y": 0.786340127042136
+              },
+              "5": {
+                "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": -0.99325
+              },
+              "13": {
+                "src": "assets/native-d1105ee671b205bf41ac5873871373922b3f6832e6f6cccf25ff6c9033751137.jpg",
+                "zoom": 1.97993,
+                "pan_x": -0.54329,
+                "pan_y": 0.99138
+              },
+              "10": {
+                "src": "assets/native-6e508b972c7d09a72d128fc488bb0ae81187e34b49fa8de92716a21e5302a1ca.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": 0.8765
+              },
+              "1": {
+                "src": "assets/native-2f16a8e234a4624c5b7b06d5f1ae4bf486c5efb43ef94b5930a257ed414d7d69.jpg",
+                "zoom": 2.40662,
+                "pan_x": 0.94013,
+                "pan_y": 1
+              },
+              "17": {
+                "src": "assets/native-7e97ea7106f75b347262ac1bdb9ea81e91c8ac43ffd700bf9cdaa23137e336eb.jpg",
+                "zoom": 2.07893,
+                "pan_x": 0.0,
+                "pan_y": 0.96034
+              },
+              "8": {
+                "src": "assets/native-447c4be6e55be7df15e78ec7c2fb99fe265563e3baab6fe4739219b8ac479342.jpg",
+                "zoom": 1.27628,
+                "pan_x": 0.0,
+                "pan_y": -0.85209
+              },
+              "7": {
+                "src": "assets/native-15f2725a82a47d634c326f2a86155afdb3e8fbf3893ad6099286412bfb4ae409.jpg",
+                "zoom": 1.97993,
+                "pan_x": -0.79585,
+                "pan_y": 0.0
+              },
+              "15": {
+                "src": "assets/native-fe206c9d4a2f29a82a8cbb15a40e3979c38ae074a5026044d397edd0f4ce9d05.jpg",
+                "zoom": 1.15763,
+                "pan_x": 0.0,
+                "pan_y": 0.99238
+              },
+              "2": {
+                "src": "assets/native-c9901a640186a3f9817e4aeee94d6bfc8387a8a1e5524b6b27e952329a5ed382.jpg",
+                "zoom": 1.4071,
+                "pan_x": 0.0,
+                "pan_y": 0.91006
+              },
+              "18": {
+                "src": "assets/native-6849e7af11ce563fc1fd04e20a386293e0439199265cd7b63f48ccfa9d848af6.jpg",
+                "zoom": 1.27628,
+                "pan_x": 0.0,
+                "pan_y": 0.84533
+              },
+              "0": {
+                "src": "assets/native-cc9ac51fc28f729781e0539cb28ce1f01523a34e90acb2e793efd42b6e0a1088.jpg",
+                "zoom": 2.40662,
+                "pan_x": 0.0,
+                "pan_y": 0.97597
+              },
+              "16": {
+                "src": "assets/native-d78e9a9bdfd92d8723dd68b97489c43054328ec5f8dcb175887af080fefb6e31.jpg",
+                "zoom": 2.18287,
+                "pan_x": 0.0,
+                "pan_y": -0.97696
+              }
+            },
+            "gallery_auto": true,
+            "color": "#221b1b",
+            "outline": "#303a42",
+            "outline_width": 5,
+            "outline_opacity": 1,
+            "background_saturation": 0,
+            "background_blur": 2,
+            "background_opacity": 0.11,
+            "background_tint": "#ffffff",
+            "background_tint_alpha": 0,
+            "background_blend": "multiply",
+            "collection_ranked": true,
+            "background_filter": true,
+            "outline_blend": "normal"
+          },
+          {
+            "id": "ccc0edffc61f",
+            "kind": "shape",
+            "name": "Цветовой фильтр",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 1.0,
+            "hidden": false,
+            "blend": "overlay",
+            "effects": {},
+            "color": "#303a42",
+            "palette_filter": true
+          },
+          {
+            "id": "cdd5bf69e2f5",
+            "kind": "shape",
+            "name": "Фильтр основных сот",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#8497ac",
+            "main_palette_filter": true
+          },
+          {
+            "id": "8732ba5ff2a2",
+            "kind": "shape",
+            "name": "Плашка",
+            "x": 0,
+            "y": 65,
+            "w": 100,
+            "h": 35,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#303a42",
+            "cover_role": "plate"
+          },
+          {
+            "id": "d51a6d831f91",
+            "kind": "text",
+            "name": "Название",
+            "x": 4,
+            "y": 73.4,
+            "w": 92,
+            "h": 13.2,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "text": "RESIDENT EVIL",
+            "font_size": 112,
+            "bold": true,
+            "align": "center",
+            "color": "#ffffff",
+            "valign": "center",
+            "fit_text": true
+          },
+          {
+            "id": "c50c405c7ccc",
+            "kind": "shape",
+            "name": "Полоска",
+            "x": 46,
+            "y": 87.2,
+            "w": 8,
+            "h": 1.1,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#8c8181",
+            "cover_role": "line"
+          }
+        ],
+        "graphics_mode": "hex"
+      }
+    ],
+    "cover_alternates": [],
+    "palette_schemes": [
+      {
+        "version": 4,
+        "name": "Основной",
+        "background": "#362727",
+        "grid": "#362727",
+        "cell_background": "#221b1b",
+        "accent": "#e5c9ca"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 2",
+        "background": "#3d2324",
+        "grid": "#3d2324",
+        "cell_background": "#271919",
+        "accent": "#f5c2c3"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 3",
+        "background": "#2b2b2b",
+        "grid": "#2b2b2b",
+        "cell_background": "#1d1d1d",
+        "accent": "#d1d1d1"
+      }
+    ],
+    "active_palette": "Основной"
+  },
+  "savedAt": "2026-12-01T20:40:44.714430+00:00",
+  "schemaVersion": 1,
+  "workspaces": [
+    {
+      "id": "cover-1",
+      "name": "Соты",
+      "file": "Resident Evil.png",
+      "width": 1600,
+      "height": 1600
+    }
+  ]
+}
