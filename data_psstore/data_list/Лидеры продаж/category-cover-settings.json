@@ -138,9 +138,9 @@
             "cells": {
               "9": {
                 "src": "assets/native-aa5c360872d6e5a66516bff73ccf59cafd5aad24da2baf1a5782f27fd0cc0b9f.jpg",
-                "zoom": 1.97993,
-                "pan_x": -0.6777706911662734,
-                "pan_y": -0.893446687840356
+                "zoom": 1.6798561151079137,
+                "pan_x": -0.6891617952194878,
+                "pan_y": -1
               },
               "6": {
                 "src": "assets/native-32951e0f27e509a1fcc2afc64dd46c1d7848aa0a90efc24cec444f35c0e4d4af.jpg",
@@ -149,10 +149,10 @@
                 "pan_y": -1
               },
               "14": {
-                "src": "assets/native-372f8ff728f0526cefa9baad4235ae6c6c7cb5a7dad7d8d65cd6da02cc19cad1.jpg",
-                "zoom": 5.381294964028777,
-                "pan_x": -0.2580582047805116,
-                "pan_y": -0.4247492453126585
+                "src": "assets/native-b357c8db3cb240e7c0ebc17bc8275717223f6f1c988f728f02cb82d07dbd81b1.jpg",
+                "zoom": 1.5035971223021583,
+                "pan_x": -0.17656211282482726,
+                "pan_y": 0.5432469101640931
               },
               "5": {
                 "src": "assets/native-58beaf6e89643cd96a7eff659eeccf09d87797c8100a915c2bf3a4a5039cfa55.jpg",
@@ -360,7 +360,7 @@
     ],
     "active_palette": "Основной"
   },
-  "savedAt": "2026-12-01T20:10:17.181066+00:00",
+  "savedAt": "2026-12-01T20:11:28.812852+00:00",
   "schemaVersion": 1,
   "workspaces": [
     {
