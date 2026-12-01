@@ -1,0 +1,374 @@
+{
+  "nativeProject": {
+    "schema": "a11-native-graphics",
+    "version": 1,
+    "active": 0,
+    "variants": [],
+    "gallery": [
+      {
+        "name": "Grand Theft Auto V",
+        "src": "assets/native-aa241e1a0fd1fc160685533cce17afea44bdeb79cd7f67df0e388bc7b460eac1.jpg",
+        "game_id": "PPSA01721",
+        "popularity": 1000.0,
+        "card_id": "RADI12712"
+      },
+      {
+        "name": "Red Dead Redemption 2",
+        "src": "assets/native-32951e0f27e509a1fcc2afc64dd46c1d7848aa0a90efc24cec444f35c0e4d4af.jpg",
+        "game_id": "CUSA08519",
+        "popularity": 949.0,
+        "card_id": "RADI15299"
+      },
+      {
+        "name": "The Witcher 3: Wild Hunt",
+        "src": "assets/native-372f8ff728f0526cefa9baad4235ae6c6c7cb5a7dad7d8d65cd6da02cc19cad1.jpg",
+        "game_id": "PPSA04021",
+        "popularity": 914.0,
+        "card_id": "RADI00011"
+      },
+      {
+        "name": "Marvel’s Spider-Man 2",
+        "src": "assets/native-58beaf6e89643cd96a7eff659eeccf09d87797c8100a915c2bf3a4a5039cfa55.jpg",
+        "game_id": "PPSA08338",
+        "popularity": 905.0,
+        "card_id": "RADI09797"
+      },
+      {
+        "name": "Cyberpunk 2077",
+        "src": "assets/native-aa5c360872d6e5a66516bff73ccf59cafd5aad24da2baf1a5782f27fd0cc0b9f.jpg",
+        "game_id": "PPSA04027",
+        "popularity": 894.0,
+        "card_id": "RADI00119"
+      },
+      {
+        "name": "God of War Ragnarök",
+        "src": "assets/native-06dbc88985ddecd11b7b1c6e365ef3390fa5d60b6649ec5815b8a17a98013110.jpg",
+        "game_id": "PPSA08330",
+        "popularity": 888.0,
+        "card_id": "RADI11162"
+      },
+      {
+        "name": "Marvel's Spider-Man: Miles Morales",
+        "src": "assets/native-131db92f3754e91b16e2a5ef4075c0e9fa12a28bae1d3105f382f1ef6f876afc.jpg",
+        "game_id": "PPSA01417",
+        "popularity": 880.0,
+        "card_id": "RADI12407"
+      },
+      {
+        "name": "Resident Evil 4",
+        "src": "assets/native-d78e9a9bdfd92d8723dd68b97489c43054328ec5f8dcb175887af080fefb6e31.jpg",
+        "game_id": "PPSA07412",
+        "popularity": 869.0,
+        "card_id": "RADI00001"
+      },
+      {
+        "name": "Helldivers 2",
+        "src": "assets/native-bc2d31a8182e7454f4b9f282a85209cc10d58bce4b32bbc6543b51b0ab31bd0b.jpg",
+        "game_id": "PPSA06016",
+        "popularity": 867.0,
+        "card_id": "RADI09199"
+      },
+      {
+        "name": "It Takes Two",
+        "src": "assets/native-b357c8db3cb240e7c0ebc17bc8275717223f6f1c988f728f02cb82d07dbd81b1.jpg",
+        "game_id": "PPSA02343",
+        "popularity": 861.0,
+        "card_id": "RADI13258"
+      },
+      {
+        "name": "Mortal Kombat X",
+        "src": "assets/native-07b15b54aa912b3dd9e0775e70669fcb97bcd8a3c5c3e9953b679dc73f637325.png",
+        "game_id": "CUSA00970",
+        "popularity": 852.0,
+        "card_id": "RADI00719"
+      },
+      {
+        "name": "Hogwarts Legacy",
+        "src": "assets/native-f9e92ee8484f54a17508fab320fd7600a56210c80c95285337290373b4a0fcbf.jpg",
+        "game_id": "PPSA01603",
+        "popularity": 848.0,
+        "card_id": "RADI10902"
+      },
+      {
+        "name": "Baldur's Gate 3",
+        "src": "assets/native-6369e1b090a927753f82d576c0d4af68e2d3feabb10d41fbb390056349a13ad5.jpg",
+        "game_id": "PPSA14002",
+        "popularity": 842.0,
+        "card_id": "RADI10045"
+      },
+      {
+        "name": "Resident Evil Requiem",
+        "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+        "game_id": "PPSA31246",
+        "popularity": 839.0,
+        "card_id": "RADI03210"
+      },
+      {
+        "name": "Clair Obscur: Exp 33",
+        "src": "assets/native-3bcce8b13066b365fe1630992daf3d97982a6432b87887083ba17c3bd4148c3f.jpg",
+        "game_id": "PPSA17599",
+        "popularity": 839.0,
+        "card_id": "RADI06242"
+      }
+    ],
+    "workspace": "#444444",
+    "canvases": [
+      {
+        "id": "cover-1",
+        "name": "Соты",
+        "width": 1600,
+        "height": 1600,
+        "background": "#352824",
+        "layers": [
+          {
+            "id": "fc8676dfc582",
+            "kind": "hex",
+            "name": "Соты",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 65,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "layout": "database",
+            "cell_width": 307.69,
+            "cells": {
+              "9": {
+                "src": "assets/native-aa5c360872d6e5a66516bff73ccf59cafd5aad24da2baf1a5782f27fd0cc0b9f.jpg",
+                "zoom": 1.97993,
+                "pan_x": -0.6777706911662734,
+                "pan_y": -0.893446687840356
+              },
+              "6": {
+                "src": "assets/native-32951e0f27e509a1fcc2afc64dd46c1d7848aa0a90efc24cec444f35c0e4d4af.jpg",
+                "zoom": 1.55133,
+                "pan_x": -0.17757050060306995,
+                "pan_y": -1
+              },
+              "14": {
+                "src": "assets/native-372f8ff728f0526cefa9baad4235ae6c6c7cb5a7dad7d8d65cd6da02cc19cad1.jpg",
+                "zoom": 5.381294964028777,
+                "pan_x": -0.2580582047805116,
+                "pan_y": -0.4247492453126585
+              },
+              "5": {
+                "src": "assets/native-58beaf6e89643cd96a7eff659eeccf09d87797c8100a915c2bf3a4a5039cfa55.jpg",
+                "zoom": 1.4071,
+                "pan_x": 0.0,
+                "pan_y": 0.96235
+              },
+              "13": {
+                "src": "assets/native-aa5c360872d6e5a66516bff73ccf59cafd5aad24da2baf1a5782f27fd0cc0b9f.jpg",
+                "zoom": 1.97993,
+                "pan_x": 0.0,
+                "pan_y": -0.92762
+              },
+              "10": {
+                "src": "assets/native-06dbc88985ddecd11b7b1c6e365ef3390fa5d60b6649ec5815b8a17a98013110.jpg",
+                "zoom": 1.21551,
+                "pan_x": 0.0,
+                "pan_y": 0.98936
+              },
+              "1": {
+                "src": "assets/native-131db92f3754e91b16e2a5ef4075c0e9fa12a28bae1d3105f382f1ef6f876afc.jpg",
+                "zoom": 1.62889,
+                "pan_x": 0.92893,
+                "pan_y": 0.6878
+              },
+              "17": {
+                "src": "assets/native-d78e9a9bdfd92d8723dd68b97489c43054328ec5f8dcb175887af080fefb6e31.jpg",
+                "zoom": 2.18287,
+                "pan_x": 0.0,
+                "pan_y": -0.97696
+              },
+              "8": {
+                "src": "assets/native-bc2d31a8182e7454f4b9f282a85209cc10d58bce4b32bbc6543b51b0ab31bd0b.jpg",
+                "zoom": 1.27628,
+                "pan_x": 0.0,
+                "pan_y": 0.89774
+              },
+              "7": {
+                "src": "assets/native-b357c8db3cb240e7c0ebc17bc8275717223f6f1c988f728f02cb82d07dbd81b1.jpg",
+                "zoom": 1.88565,
+                "pan_x": 0.0,
+                "pan_y": 0.93624
+              },
+              "15": {
+                "src": "assets/native-07b15b54aa912b3dd9e0775e70669fcb97bcd8a3c5c3e9953b679dc73f637325.png",
+                "zoom": 1.97993,
+                "pan_x": 0.0,
+                "pan_y": -0.61077
+              },
+              "2": {
+                "src": "assets/native-f9e92ee8484f54a17508fab320fd7600a56210c80c95285337290373b4a0fcbf.jpg",
+                "zoom": 1.97993,
+                "pan_x": 0.0,
+                "pan_y": -0.99428
+              },
+              "18": {
+                "src": "assets/native-6369e1b090a927753f82d576c0d4af68e2d3feabb10d41fbb390056349a13ad5.jpg",
+                "zoom": 1.4071,
+                "pan_x": 0.0,
+                "pan_y": 1
+              },
+              "0": {
+                "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": -0.99325
+              },
+              "16": {
+                "src": "assets/native-3bcce8b13066b365fe1630992daf3d97982a6432b87887083ba17c3bd4148c3f.jpg",
+                "zoom": 1.1025,
+                "pan_x": 0.0,
+                "pan_y": 0.71905
+              }
+            },
+            "gallery_auto": true,
+            "color": "#221b19",
+            "outline": "#2c172a",
+            "outline_width": 5,
+            "outline_opacity": 1,
+            "background_saturation": 0,
+            "background_blur": 2,
+            "background_opacity": 0.11,
+            "background_tint": "#ffffff",
+            "background_tint_alpha": 0,
+            "background_blend": "multiply",
+            "collection_ranked": true,
+            "background_filter": true,
+            "outline_blend": "normal"
+          },
+          {
+            "id": "9c09903f6b87",
+            "kind": "shape",
+            "name": "Цветовой фильтр",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0.8358778625954199,
+            "hidden": false,
+            "blend": "color",
+            "effects": {},
+            "color": "#2c172a",
+            "palette_filter": true
+          },
+          {
+            "id": "41cc53bc1fe2",
+            "kind": "shape",
+            "name": "Фильтр основных сот",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#8497ac",
+            "main_palette_filter": true
+          },
+          {
+            "id": "4869268f3f6e",
+            "kind": "shape",
+            "name": "Плашка",
+            "x": 0,
+            "y": 65,
+            "w": 100,
+            "h": 35,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#2c172a",
+            "cover_role": "plate"
+          },
+          {
+            "id": "2e3c15a3a2d7",
+            "kind": "text",
+            "name": "Название",
+            "x": 4,
+            "y": 73.4,
+            "w": 92,
+            "h": 13.2,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "text": "ЛИДЕРЫ ПРОДАЖ",
+            "font_size": 112,
+            "bold": true,
+            "align": "center",
+            "color": "#ffffff",
+            "valign": "center",
+            "fit_text": true
+          },
+          {
+            "id": "1ff994b1fef4",
+            "kind": "shape",
+            "name": "Полоска",
+            "x": 46,
+            "y": 87.2,
+            "w": 8,
+            "h": 1.1,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#e5cac3",
+            "cover_role": "line"
+          }
+        ],
+        "graphics_mode": "hex"
+      }
+    ],
+    "cover_alternates": [],
+    "palette_schemes": [
+      {
+        "version": 4,
+        "name": "Основной",
+        "background": "#352824",
+        "grid": "#352824",
+        "cell_background": "#221b19",
+        "accent": "#e5cac3"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 2",
+        "background": "#461d13",
+        "grid": "#461d13",
+        "cell_background": "#2c1611",
+        "accent": "#ffc0af"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 3",
+        "background": "#2b2b2b",
+        "grid": "#2b2b2b",
+        "cell_background": "#1d1d1d",
+        "accent": "#d1d1d1"
+      }
+    ],
+    "active_palette": "Основной"
+  },
+  "savedAt": "2026-12-01T20:10:17.181066+00:00",
+  "schemaVersion": 1,
+  "workspaces": [
+    {
+      "id": "cover-1",
+      "name": "Соты",
+      "file": "Лидеры продаж.png",
+      "width": 1600,
+      "height": 1600
+    }
+  ]
+}
