@@ -97,8 +97,8 @@
               "9": {
                 "src": "assets/native-96cd09aad351701d97b33dff8eb285300ad1af884e917abaf2384bc56784121b.jpg",
                 "zoom": 1.79586,
-                "pan_x": 1,
-                "pan_y": -0.5425479506962403
+                "pan_x": 0.8917845114944606,
+                "pan_y": -0.5368523986696331
               },
               "6": {
                 "src": "assets/native-4e68fb155d04b7d3ca7b16441377c607452cd4091fc2c9e027a4f39402ec3cf3.jpg",
@@ -302,7 +302,7 @@
     ],
     "active_palette": "Основной"
   },
-  "savedAt": "2026-12-01T20:14:27.005329+00:00",
+  "savedAt": "2026-12-01T20:14:54.744098+00:00",
   "schemaVersion": 1,
   "workspaces": [
     {
