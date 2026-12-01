@@ -3,6 +3,73 @@
     "schema": "a11-native-graphics",
     "version": 1,
     "active": 0,
+    "variants": [],
+    "gallery": [
+      {
+        "name": "Until Dawn",
+        "src": "assets/native-96cd09aad351701d97b33dff8eb285300ad1af884e917abaf2384bc56784121b.jpg",
+        "game_id": "PPSA15421",
+        "popularity": 701.0,
+        "card_id": "RADI07649"
+      },
+      {
+        "name": "ACE COMBAT 8: WINGS OF THEVE",
+        "src": "assets/native-64f1e90e9262a65bce1ec54d33041691fcd68fd8f25bbdb62eeb23d875c7d115.jpg",
+        "game_id": "PPSA24913",
+        "popularity": 626.0,
+        "card_id": "RADI00832"
+      },
+      {
+        "name": "STAR WARS: Galactic Racer",
+        "src": "assets/native-f0d33d9195051be50e0fe7bbec6572dee93cd5db0a63b630ae3718ce4d8f350c.jpg",
+        "game_id": "PPSA28416",
+        "popularity": 593.0,
+        "card_id": "RADI00819"
+      },
+      {
+        "name": "Minecraft Dungeons II",
+        "src": "assets/native-8f20fe2c9af61780654b337eb2feda39779906e7b1b2b48165cdbe82dfbab591.jpg",
+        "game_id": "PPSA16064",
+        "popularity": 571.0,
+        "card_id": "RADI00907"
+      },
+      {
+        "name": "Dune: Awakening",
+        "src": "assets/native-60b90c507e4e60419983e6e6a25333d72a53d38877f69883083b0449c334fcca.jpg",
+        "game_id": "PPSA02391",
+        "popularity": 527.0,
+        "card_id": "RADI01029"
+      },
+      {
+        "name": "Way of the Hunter 2",
+        "src": "assets/native-441f1f2b39955390429d8c444dfca10ff3521220e3b5f585b0f94bdcdb1899c9.jpg",
+        "game_id": "PPSA17911",
+        "popularity": 515.0,
+        "card_id": "RADI00906"
+      },
+      {
+        "name": "Rayman Legends Retold",
+        "src": "assets/native-d151ac39a07ee74c8adfebf50b1976e3de1b76a63ee1b753da42af422fdec43a.jpg",
+        "game_id": "PPSA34056",
+        "popularity": 1.0,
+        "card_id": "RADI00169"
+      },
+      {
+        "name": "Tomb Raider: Legacy of Atlantis",
+        "src": "assets/native-84fa15f688d5faa35fe6767ab18b0c2d01ac8c7eb18536d63a8b3c6e10f31009.jpg",
+        "game_id": "PPSA29000",
+        "popularity": 1.0,
+        "card_id": "RADI00040"
+      },
+      {
+        "name": "Fable",
+        "src": "assets/native-4e68fb155d04b7d3ca7b16441377c607452cd4091fc2c9e027a4f39402ec3cf3.jpg",
+        "game_id": "PPSA31381",
+        "popularity": 1.0,
+        "card_id": "RADI00036"
+      }
+    ],
+    "workspace": "#444444",
     "canvases": [
       {
         "id": "cover-1",
@@ -12,7 +79,7 @@
         "background": "#2b2b2b",
         "layers": [
           {
-            "id": "0259e85697bb",
+            "id": "c06c6ecf02bf",
             "kind": "hex",
             "name": "Соты",
             "x": 0,
@@ -28,28 +95,28 @@
             "cell_width": 307.69,
             "cells": {
               "9": {
-                "src": "assets/native-09ea787853e55af581b04bbe4c6685cfc498a35c58070e275cc6bee9acc5b108.jpg",
-                "zoom": 2.29202,
-                "pan_x": 0.0,
-                "pan_y": 0.99293
-              },
-              "6": {
-                "src": "assets/native-c2c6982a539c4f035a025f09aa5ff0585235b97617fd399e0c6fef49aa858cca.jpg",
-                "zoom": 1.62889,
-                "pan_x": -0.85356,
-                "pan_y": 0.05768
-              },
-              "14": {
-                "src": "assets/native-2e917d63c6f5b8717efa6826cbeecd6ca4d008787e80ef80bec2ce0cf1564a12.jpg",
-                "zoom": 1.62889,
-                "pan_x": 0.0,
-                "pan_y": -0.91873
-              },
-              "5": {
                 "src": "assets/native-96cd09aad351701d97b33dff8eb285300ad1af884e917abaf2384bc56784121b.jpg",
                 "zoom": 1.79586,
-                "pan_x": 0.97456,
-                "pan_y": -0.82163
+                "pan_x": 1,
+                "pan_y": -0.5425479506962403
+              },
+              "6": {
+                "src": "assets/native-4e68fb155d04b7d3ca7b16441377c607452cd4091fc2c9e027a4f39402ec3cf3.jpg",
+                "zoom": 1.21551,
+                "pan_x": 0.0,
+                "pan_y": 0.96101
+              },
+              "14": {
+                "src": "assets/native-84fa15f688d5faa35fe6767ab18b0c2d01ac8c7eb18536d63a8b3c6e10f31009.jpg",
+                "zoom": 2.40662,
+                "pan_x": -0.17086656079821985,
+                "pan_y": -0.7189744479733926
+              },
+              "5": {
+                "src": "assets/native-60b90c507e4e60419983e6e6a25333d72a53d38877f69883083b0449c334fcca.jpg",
+                "zoom": 1.4071,
+                "pan_x": 0.99914,
+                "pan_y": 0.93126
               },
               "13": {
                 "src": "assets/native-7ff5f9c19477b76e27c0cee48c961eca4944d9e9228d7eff956dcd192cd90535.jpg",
@@ -58,10 +125,10 @@
                 "pan_y": 0.969
               },
               "10": {
-                "src": "assets/native-64f1e90e9262a65bce1ec54d33041691fcd68fd8f25bbdb62eeb23d875c7d115.jpg",
-                "zoom": 2.07893,
+                "src": "assets/native-d151ac39a07ee74c8adfebf50b1976e3de1b76a63ee1b753da42af422fdec43a.jpg",
+                "zoom": 1.55133,
                 "pan_x": 0.0,
-                "pan_y": 0.95569
+                "pan_y": 0.93085
               },
               "1": {
                 "src": "assets/native-e93bc0910e2c2a8f9baeec041f6ba0672cbd113b93f74eb0fe4e78eee4849617.jpg",
@@ -134,7 +201,7 @@
             "outline_blend": "normal"
           },
           {
-            "id": "03b6e66b49d0",
+            "id": "58504b61d58e",
             "kind": "shape",
             "name": "Цветовой фильтр",
             "x": 0,
@@ -150,7 +217,7 @@
             "palette_filter": true
           },
           {
-            "id": "7740b252a1cb",
+            "id": "56e9df191ccd",
             "kind": "shape",
             "name": "Фильтр основных сот",
             "x": 0,
@@ -166,7 +233,7 @@
             "main_palette_filter": true
           },
           {
-            "id": "b547d541dbcb",
+            "id": "c930c7edb393",
             "kind": "shape",
             "name": "Плашка",
             "x": 0,
@@ -182,7 +249,7 @@
             "cover_role": "plate"
           },
           {
-            "id": "ec20846215c3",
+            "id": "54cde221e8ce",
             "kind": "text",
             "name": "Название",
             "x": 4,
@@ -203,7 +270,7 @@
             "fit_text": true
           },
           {
-            "id": "ebd871a54d88",
+            "id": "0fb01ec17db9",
             "kind": "shape",
             "name": "Полоска",
             "x": 46,
@@ -218,118 +285,11 @@
             "color": "#d1d1d1",
             "cover_role": "line"
           }
-        ]
+        ],
+        "graphics_mode": "hex"
       }
     ],
-    "variants": [],
-    "gallery": [
-      {
-        "name": "Call of Duty: Modern Warfare 4",
-        "src": "assets/native-09ea787853e55af581b04bbe4c6685cfc498a35c58070e275cc6bee9acc5b108.jpg",
-        "game_id": "PPSA07950",
-        "popularity": 978.0,
-        "card_id": "RADI00573"
-      },
-      {
-        "name": "EA SPORTS FC 27",
-        "src": "assets/native-c2c6982a539c4f035a025f09aa5ff0585235b97617fd399e0c6fef49aa858cca.jpg",
-        "game_id": "PPSA34015",
-        "popularity": 804.0,
-        "card_id": "RADI00954"
-      },
-      {
-        "name": "Phantom Blade Zero",
-        "src": "assets/native-2e917d63c6f5b8717efa6826cbeecd6ca4d008787e80ef80bec2ce0cf1564a12.jpg",
-        "game_id": "PPSA34579",
-        "popularity": 724.0,
-        "card_id": "RADI00487"
-      },
-      {
-        "name": "Until Dawn",
-        "src": "assets/native-96cd09aad351701d97b33dff8eb285300ad1af884e917abaf2384bc56784121b.jpg",
-        "game_id": "PPSA15421",
-        "popularity": 701.0,
-        "card_id": "RADI07649"
-      },
-      {
-        "name": "CONTROL Resonant",
-        "src": "assets/native-7ff5f9c19477b76e27c0cee48c961eca4944d9e9228d7eff956dcd192cd90535.jpg",
-        "game_id": "PPSA34547",
-        "popularity": 677.0,
-        "card_id": "RADI00959"
-      },
-      {
-        "name": "ACE COMBAT 8: WINGS OF THEVE",
-        "src": "assets/native-64f1e90e9262a65bce1ec54d33041691fcd68fd8f25bbdb62eeb23d875c7d115.jpg",
-        "game_id": "PPSA24913",
-        "popularity": 626.0,
-        "card_id": "RADI00832"
-      },
-      {
-        "name": "SILENT HILL: Townfall",
-        "src": "assets/native-e93bc0910e2c2a8f9baeec041f6ba0672cbd113b93f74eb0fe4e78eee4849617.jpg",
-        "game_id": "PPSA33286",
-        "popularity": 609.0,
-        "card_id": "RADI01020"
-      },
-      {
-        "name": "STAR WARS: Galactic Racer",
-        "src": "assets/native-f0d33d9195051be50e0fe7bbec6572dee93cd5db0a63b630ae3718ce4d8f350c.jpg",
-        "game_id": "PPSA28416",
-        "popularity": 593.0,
-        "card_id": "RADI00819"
-      },
-      {
-        "name": "Minecraft Dungeons II",
-        "src": "assets/native-8f20fe2c9af61780654b337eb2feda39779906e7b1b2b48165cdbe82dfbab591.jpg",
-        "game_id": "PPSA16064",
-        "popularity": 571.0,
-        "card_id": "RADI00907"
-      },
-      {
-        "name": "Dune: Awakening",
-        "src": "assets/native-60b90c507e4e60419983e6e6a25333d72a53d38877f69883083b0449c334fcca.jpg",
-        "game_id": "PPSA02391",
-        "popularity": 527.0,
-        "card_id": "RADI01029"
-      },
-      {
-        "name": "Way of the Hunter 2",
-        "src": "assets/native-441f1f2b39955390429d8c444dfca10ff3521220e3b5f585b0f94bdcdb1899c9.jpg",
-        "game_id": "PPSA17911",
-        "popularity": 515.0,
-        "card_id": "RADI00906"
-      },
-      {
-        "name": "Grand Theft Auto VI",
-        "src": "assets/native-b801c42e50ce1bb389ed218b5fc67e9a592c588bc56d9053ca7fb8698ca7d89c.jpg",
-        "game_id": "PPSA01547",
-        "popularity": 1.0,
-        "card_id": "RADI00179"
-      },
-      {
-        "name": "Rayman Legends Retold",
-        "src": "assets/native-d151ac39a07ee74c8adfebf50b1976e3de1b76a63ee1b753da42af422fdec43a.jpg",
-        "game_id": "PPSA34056",
-        "popularity": 1.0,
-        "card_id": "RADI00169"
-      },
-      {
-        "name": "Tomb Raider: Legacy of Atlantis",
-        "src": "assets/native-84fa15f688d5faa35fe6767ab18b0c2d01ac8c7eb18536d63a8b3c6e10f31009.jpg",
-        "game_id": "PPSA29000",
-        "popularity": 1.0,
-        "card_id": "RADI00040"
-      },
-      {
-        "name": "Fable",
-        "src": "assets/native-4e68fb155d04b7d3ca7b16441377c607452cd4091fc2c9e027a4f39402ec3cf3.jpg",
-        "game_id": "PPSA31381",
-        "popularity": 1.0,
-        "card_id": "RADI00036"
-      }
-    ],
-    "workspace": "#444444",
+    "cover_alternates": [],
     "palette_schemes": [
       {
         "version": 4,
@@ -342,7 +302,7 @@
     ],
     "active_palette": "Основной"
   },
-  "savedAt": "2026-12-01T20:13:39.238604+00:00",
+  "savedAt": "2026-12-01T20:14:27.005329+00:00",
   "schemaVersion": 1,
   "workspaces": [
     {
