@@ -70,6 +70,17 @@
       }
     ],
     "workspace": "#444444",
+    "palette_schemes": [
+      {
+        "version": 4,
+        "name": "Основной",
+        "background": "#2b2b2b",
+        "grid": "#2b2b2b",
+        "cell_background": "#1d1d1d",
+        "accent": "#d1d1d1"
+      }
+    ],
+    "active_palette": "Основной",
     "canvases": [
       {
         "id": "cover-1",
@@ -289,20 +300,9 @@
         "graphics_mode": "hex"
       }
     ],
-    "cover_alternates": [],
-    "palette_schemes": [
-      {
-        "version": 4,
-        "name": "Основной",
-        "background": "#2b2b2b",
-        "grid": "#2b2b2b",
-        "cell_background": "#1d1d1d",
-        "accent": "#d1d1d1"
-      }
-    ],
-    "active_palette": "Основной"
+    "cover_alternates": []
   },
-  "savedAt": "2026-12-01T20:14:54.744098+00:00",
+  "savedAt": "2026-12-01T20:20:56.158440+00:00",
   "schemaVersion": 1,
   "workspaces": [
     {
