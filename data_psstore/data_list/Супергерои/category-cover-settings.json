@@ -1,0 +1,374 @@
+{
+  "nativeProject": {
+    "schema": "a11-native-graphics",
+    "version": 1,
+    "active": 0,
+    "variants": [],
+    "gallery": [
+      {
+        "name": "Marvel's Spider-Man",
+        "src": "assets/native-9fc82723dfebddeffe6cc09178884abdf55e02bc46fdb070741ad1aa83ccb877.jpg",
+        "game_id": "PPSA01468",
+        "popularity": 915.0,
+        "card_id": "RADI10540"
+      },
+      {
+        "name": "Marvel’s Spider-Man 2",
+        "src": "assets/native-58beaf6e89643cd96a7eff659eeccf09d87797c8100a915c2bf3a4a5039cfa55.jpg",
+        "game_id": "PPSA08338",
+        "popularity": 905.0,
+        "card_id": "RADI09797"
+      },
+      {
+        "name": "Marvel's Spider-Man: Miles Morales",
+        "src": "assets/native-131db92f3754e91b16e2a5ef4075c0e9fa12a28bae1d3105f382f1ef6f876afc.jpg",
+        "game_id": "PPSA01417",
+        "popularity": 880.0,
+        "card_id": "RADI12407"
+      },
+      {
+        "name": "Injustice: Gods Among Us",
+        "src": "assets/native-d1d0e9ecc5f2c89b4dd7efea75e69587fa00100bb3648cb3c08112f6c1fe08d2.jpg",
+        "game_id": "CUSA00051",
+        "popularity": 863.0,
+        "card_id": "RADI02210"
+      },
+      {
+        "name": "inFAMOUS Second Son",
+        "src": "assets/native-4520a556cfbd55baf1f845b35894859ae9e04386ac4764b82ba0a6ce0170e3c9.jpg",
+        "game_id": "CUSA00004",
+        "popularity": 856.0,
+        "card_id": "RADI15155"
+      },
+      {
+        "name": "Metal Gear Solid V: Ground Zeroes",
+        "src": "assets/native-0afca438e59fae6ae2d103cf1fff4c8e2c6f7c451e90870f2f9e19dd5eba5e67.jpg",
+        "game_id": "CUSA00211",
+        "popularity": 852.0,
+        "card_id": "RADI02435"
+      },
+      {
+        "name": "Metal Gear Solid V: The Phantom Pain",
+        "src": "assets/native-bf92347463120d21b2c10d75f9edbc62e0aeb09a93d3604a40131f6bc71c61e7.jpg",
+        "game_id": "CUSA01154",
+        "popularity": 829.0,
+        "card_id": "RADI00931"
+      },
+      {
+        "name": "DRAGON BALL Z: KAKAROT",
+        "src": "assets/native-8c567a5764197ae2b1bd89b98998bc7207f071fb321822332edbdf852f326f9d.jpg",
+        "game_id": "PPSA08083",
+        "popularity": 825.0,
+        "card_id": "RADI12508"
+      },
+      {
+        "name": "DRAGON BALL: Sparking! ZERO",
+        "src": "assets/native-feb2eff7df3a9f91ce7f00899d53018bac602428ec5ad5937f8723d6a1b85c67.jpg",
+        "game_id": "PPSA15210",
+        "popularity": 807.0,
+        "card_id": "RADI07569"
+      },
+      {
+        "name": "Dispatch",
+        "src": "assets/native-f65338a317a0e6ec55102b23814cec9f689881aeea89226f574aaf8be64e4555.jpg",
+        "game_id": "PPSA27158",
+        "popularity": 793.0,
+        "card_id": "RADI04679"
+      },
+      {
+        "name": "LEGO Marvel Super Heroes",
+        "src": "assets/native-ee0fc3ae4866a2d91586d2be5c16a32b6bc942a42170b7543a08d548183b848a.png",
+        "game_id": "CUSA00044",
+        "popularity": 789.0,
+        "card_id": "RADI00070"
+      },
+      {
+        "name": "CONTROL",
+        "src": "assets/native-6e6af44d5d9bbd320e1171cbdb4a3345315637dc23e22ac17a490053df2ce511.jpg",
+        "game_id": "PPSA01951",
+        "popularity": 783.0,
+        "card_id": "RADI00415"
+      },
+      {
+        "name": "Injustice 2",
+        "src": "assets/native-a85c910d507148ba8a788cd03b0a7b6d0215c65c39001dd5eb2cc26604af9e8f.jpg",
+        "game_id": "CUSA05459",
+        "popularity": 768.0,
+        "card_id": "RADI00394"
+      },
+      {
+        "name": "Marvel's Guardians of the Galaxy",
+        "src": "assets/native-5de0e9fda2978afe00abc17069d2f71c0a95d4ef22168d881b80811584a1c239.jpg",
+        "game_id": "PPSA01750",
+        "popularity": 764.0,
+        "card_id": "RADI01655"
+      },
+      {
+        "name": "Suicide Squad: Kill the Justice League",
+        "src": "assets/native-641cc96d25143bcdb632bba977812d3d58c5a608ee740dad7293edda81ddb439.jpg",
+        "game_id": "PPSA03913",
+        "popularity": 763.0,
+        "card_id": "RADI09237"
+      }
+    ],
+    "workspace": "#444444",
+    "canvases": [
+      {
+        "id": "cover-1",
+        "name": "Соты",
+        "width": 1600,
+        "height": 1600,
+        "background": "#471c18",
+        "layers": [
+          {
+            "id": "13cf0310057f",
+            "kind": "hex",
+            "name": "Соты",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 65,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "layout": "database",
+            "cell_width": 307.69,
+            "cells": {
+              "9": {
+                "src": "assets/native-a85c910d507148ba8a788cd03b0a7b6d0215c65c39001dd5eb2cc26604af9e8f.jpg",
+                "zoom": 1.15763,
+                "pan_x": 0.0,
+                "pan_y": 0.80683
+              },
+              "6": {
+                "src": "assets/native-58beaf6e89643cd96a7eff659eeccf09d87797c8100a915c2bf3a4a5039cfa55.jpg",
+                "zoom": 2.0575539568345325,
+                "pan_x": 0.11391104053214682,
+                "pan_y": 0.2561015487006899
+              },
+              "14": {
+                "src": "assets/native-4520a556cfbd55baf1f845b35894859ae9e04386ac4764b82ba0a6ce0170e3c9.jpg",
+                "zoom": 1.47746,
+                "pan_x": 0.33034201754322645,
+                "pan_y": 0.7553556790687432
+              },
+              "5": {
+                "src": "assets/native-d1d0e9ecc5f2c89b4dd7efea75e69587fa00100bb3648cb3c08112f6c1fe08d2.jpg",
+                "zoom": 1.27628,
+                "pan_x": 0.0,
+                "pan_y": 0.93663
+              },
+              "13": {
+                "src": "assets/native-4520a556cfbd55baf1f845b35894859ae9e04386ac4764b82ba0a6ce0170e3c9.jpg",
+                "zoom": 1.47746,
+                "pan_x": 0.0,
+                "pan_y": 0.9547
+              },
+              "10": {
+                "src": "assets/native-0afca438e59fae6ae2d103cf1fff4c8e2c6f7c451e90870f2f9e19dd5eba5e67.jpg",
+                "zoom": 1.1025,
+                "pan_x": 0.0,
+                "pan_y": 0.71905
+              },
+              "1": {
+                "src": "assets/native-bf92347463120d21b2c10d75f9edbc62e0aeb09a93d3604a40131f6bc71c61e7.jpg",
+                "zoom": 1.1025,
+                "pan_x": 0.0,
+                "pan_y": 0.67851
+              },
+              "17": {
+                "src": "assets/native-8c567a5764197ae2b1bd89b98998bc7207f071fb321822332edbdf852f326f9d.jpg",
+                "zoom": 2.07893,
+                "pan_x": -0.48561,
+                "pan_y": -0.97804
+              },
+              "8": {
+                "src": "assets/native-feb2eff7df3a9f91ce7f00899d53018bac602428ec5ad5937f8723d6a1b85c67.jpg",
+                "zoom": 1.21551,
+                "pan_x": 0.0,
+                "pan_y": 0.8457
+              },
+              "7": {
+                "src": "assets/native-f65338a317a0e6ec55102b23814cec9f689881aeea89226f574aaf8be64e4555.jpg",
+                "zoom": 1.55133,
+                "pan_x": 0.0,
+                "pan_y": 0.95422
+              },
+              "15": {
+                "src": "assets/native-ee0fc3ae4866a2d91586d2be5c16a32b6bc942a42170b7543a08d548183b848a.png",
+                "zoom": 1.27628,
+                "pan_x": -0.92015,
+                "pan_y": 0.39052
+              },
+              "2": {
+                "src": "assets/native-6e6af44d5d9bbd320e1171cbdb4a3345315637dc23e22ac17a490053df2ce511.jpg",
+                "zoom": 1.27628,
+                "pan_x": 0.0,
+                "pan_y": 0.869
+              },
+              "18": {
+                "src": "assets/native-a85c910d507148ba8a788cd03b0a7b6d0215c65c39001dd5eb2cc26604af9e8f.jpg",
+                "zoom": 1.15763,
+                "pan_x": 0.0,
+                "pan_y": 0.80683
+              },
+              "0": {
+                "src": "assets/native-5de0e9fda2978afe00abc17069d2f71c0a95d4ef22168d881b80811584a1c239.jpg",
+                "zoom": 2.07893,
+                "pan_x": -0.98518,
+                "pan_y": 1
+              },
+              "16": {
+                "src": "assets/native-641cc96d25143bcdb632bba977812d3d58c5a608ee740dad7293edda81ddb439.jpg",
+                "zoom": 2.40662,
+                "pan_x": 0.94372,
+                "pan_y": 0.97851
+              }
+            },
+            "gallery_auto": true,
+            "color": "#2c1613",
+            "outline": "#471c18",
+            "outline_width": 5,
+            "outline_opacity": 1,
+            "background_saturation": 0,
+            "background_blur": 2,
+            "background_opacity": 0.11,
+            "background_tint": "#ffffff",
+            "background_tint_alpha": 0,
+            "background_blend": "multiply",
+            "collection_ranked": true,
+            "background_filter": true,
+            "outline_blend": "normal"
+          },
+          {
+            "id": "c5b457eec6db",
+            "kind": "shape",
+            "name": "Цветовой фильтр",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0.25,
+            "hidden": false,
+            "blend": "color",
+            "effects": {},
+            "color": "#8497ac",
+            "palette_filter": true
+          },
+          {
+            "id": "7837c5ed92b7",
+            "kind": "shape",
+            "name": "Фильтр основных сот",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#8497ac",
+            "main_palette_filter": true
+          },
+          {
+            "id": "5a36e99dfc62",
+            "kind": "shape",
+            "name": "Плашка",
+            "x": 0,
+            "y": 65,
+            "w": 100,
+            "h": 35,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#471c18",
+            "cover_role": "plate"
+          },
+          {
+            "id": "e923d82eb867",
+            "kind": "text",
+            "name": "Название",
+            "x": 4,
+            "y": 73.4,
+            "w": 92,
+            "h": 13.2,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "text": "СУПЕРГЕРОИ",
+            "font_size": 112,
+            "bold": true,
+            "align": "center",
+            "color": "#ffffff",
+            "valign": "center",
+            "fit_text": true
+          },
+          {
+            "id": "dad2d581c260",
+            "kind": "shape",
+            "name": "Полоска",
+            "x": 46,
+            "y": 87.2,
+            "w": 8,
+            "h": 1.1,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#ffbfb6",
+            "cover_role": "line"
+          }
+        ],
+        "graphics_mode": "hex"
+      }
+    ],
+    "cover_alternates": [],
+    "palette_schemes": [
+      {
+        "version": 4,
+        "name": "Основной",
+        "background": "#471c18",
+        "grid": "#471c18",
+        "cell_background": "#2c1613",
+        "accent": "#ffbfb6"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 2",
+        "background": "#272b36",
+        "grid": "#272b36",
+        "cell_background": "#1a1d23",
+        "accent": "#c9d1e5"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 3",
+        "background": "#2b2b2b",
+        "grid": "#2b2b2b",
+        "cell_background": "#1d1d1d",
+        "accent": "#d1d1d1"
+      }
+    ],
+    "active_palette": "Основной"
+  },
+  "savedAt": "2026-12-01T20:36:02.042000+00:00",
+  "schemaVersion": 1,
+  "workspaces": [
+    {
+      "id": "cover-1",
+      "name": "Соты",
+      "file": "Супергерои.png",
+      "width": 1600,
+      "height": 1600
+    }
+  ]
+}
