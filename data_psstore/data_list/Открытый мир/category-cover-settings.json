@@ -324,7 +324,7 @@
             "hidden": false,
             "blend": "normal",
             "effects": {},
-            "color": "#d3d3bb",
+            "color": "#f6f000",
             "cover_role": "line"
           }
         ],
@@ -368,7 +368,7 @@
     ],
     "active_palette": "Основной"
   },
-  "savedAt": "2026-12-01T20:05:09.602457+00:00",
+  "savedAt": "2026-12-01T20:05:38.939631+00:00",
   "schemaVersion": 1,
   "workspaces": [
     {
