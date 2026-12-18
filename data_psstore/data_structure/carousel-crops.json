@@ -271,6 +271,15 @@
       1
     ]
   },
+  "card:RADI05775": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_JP9000-PPSA02015_00-DS2OTB0000000001_SLAVI10950_DEATH STRANDING 2 ON THE BEACH_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "19b42c49221f5a8f2cafa271e4dbcad6de2ea75a"
+  },
   "card:RADI05936": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA10123_00-ACRGAMEPS4000001_SLAVI13049_Assassin's Creed Rogue Remastered_1.jpg",
     "position": [
