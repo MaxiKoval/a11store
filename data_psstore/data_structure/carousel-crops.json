@@ -337,6 +337,15 @@
       1.38
     ]
   },
+  "card:RADI11419": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA07642_00-THELASTOFUSPART1_SLAVI24693_The Last of Us Part I_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "d4419e75b5d3d5000a2293dff189d35fdbfbbfbd"
+  },
   "card:RADI12395": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-PPSA01532_00-GAME000000000000_SLAVI00517_Assassin's Creed Valhalla_1.jpg",
     "position": [
