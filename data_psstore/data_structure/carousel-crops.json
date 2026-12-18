@@ -169,6 +169,15 @@
       1.52
     ]
   },
+  "card:RADI01148": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP9000-PPSA03671_00-MARVELSWOLVERINE_SLAVI01914_Marvel’s Wolverine_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "02e98a093764e72344fe89756125b40d18314808"
+  },
   "card:RADI01461": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA04893_00-ACLEGACYHD000000_SLAVI02524_Assassin’s Creed The Ezio Collection_1.jpg",
     "position": [
