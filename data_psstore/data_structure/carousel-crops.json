@@ -313,6 +313,15 @@
       1.52
     ]
   },
+  "card:RADI09797": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA08338_00-MARVELSPIDERMAN2_SLAVI20663_Marvel’s Spider-Man 2_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "359463afb3eec378f4095bea86ea8396529f26ed"
+  },
   "card:RADI09886": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-PPSA13960_00-EDITIONDELUXE000_SLAVI20877_Assassin's Creed Mirage Deluxe Edition_1.jpg",
     "position": [
