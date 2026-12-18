@@ -263,6 +263,15 @@
       1
     ]
   },
+  "card:RADI05243": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_HP9000-PPSA26358_00-LOSTSOULASIDE000_SLAVI09749_Lost Soul Aside_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "02e98a093764e72344fe89756125b40d18314808"
+  },
   "card:RADI05269": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP6312-PPSA17525_00-0219247498273183_SLAVI09781_Gears of War Reloaded_1.jpg",
     "position": [
