@@ -313,6 +313,15 @@
       1.52
     ]
   },
+  "card:RADI07883": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA21567_00-0000000000000000_SLAVI16014_ASTRO BOT_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "0c75ea3ab648c201d5f54dd15c45fcfd076cd73f"
+  },
   "card:RADI08708": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA13197_00-STELLARBLADE0000_SLAVI18034_Stellar Blade_1.jpg",
     "position": [
