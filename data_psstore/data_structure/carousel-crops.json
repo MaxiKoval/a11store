@@ -313,6 +313,15 @@
       1.52
     ]
   },
+  "card:RADI08708": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA13197_00-STELLARBLADE0000_SLAVI18034_Stellar Blade_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "a3a85d65b2a064f5415aff1c1ad1ec0f93645e28"
+  },
   "card:RADI09797": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA08338_00-MARVELSPIDERMAN2_SLAVI20663_Marvel’s Spider-Man 2_1.jpg",
     "position": [
