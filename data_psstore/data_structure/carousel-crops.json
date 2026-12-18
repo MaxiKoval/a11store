@@ -340,6 +340,15 @@
     ],
     "wallpaper_sha": "a3a85d65b2a064f5415aff1c1ad1ec0f93645e28"
   },
+  "card:RADI08921": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA04540_00-RONINFULLGAME001_SLAVI18545_Rise of the Ronin_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "f11873cb8ec8011c700e00b0f9f48469be14c867"
+  },
   "card:RADI09797": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA08338_00-MARVELSPIDERMAN2_SLAVI20663_Marvel’s Spider-Man 2_1.jpg",
     "position": [
