@@ -32,6 +32,14 @@
       1
     ]
   },
+  "card:RADI00072": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA00556_00-THELASTOFUS00000_SLAVI00132_The Last of Us Remastered_1.jpg",
+    "position": [
+      73.681,
+      0,
+      1
+    ]
+  },
   "card:RADI00078": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP2154-CUSA04865_00-GANGBEASTSPS04EU_SLAVI00139_Gang Beasts_1.jpg",
     "position": [
@@ -172,7 +180,7 @@
   "card:RADI01148": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP9000-PPSA03671_00-MARVELSWOLVERINE_SLAVI01914_Marvel’s Wolverine_1.jpg",
     "position": [
-      50,
+      60.413,
       0,
       1
     ],
@@ -228,6 +236,14 @@
       1.13
     ]
   },
+  "card:RADI02527": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA07631_00-SAROS00000000000_SLAVI04509_SAROS_1.jpg",
+    "position": [
+      86.781,
+      0,
+      1
+    ]
+  },
   "card:RADI02993": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA03440_00-ACCHRONICLESTRIL_SLAVI05435_Assassin's Creed Chronicles – Trilogy_1.png",
     "position": [
@@ -249,7 +265,7 @@
   "card:RADI03413": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP9000-PPSA28997_00-SONSOFSPARTAPS50_SLAVI06184_God of War Sons of Sparta_1.jpg",
     "position": [
-      50,
+      74.689,
       0,
       1
     ],
@@ -266,7 +282,7 @@
   "card:RADI05243": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_HP9000-PPSA26358_00-LOSTSOULASIDE000_SLAVI09749_Lost Soul Aside_1.jpg",
     "position": [
-      50,
+      59.069,
       0,
       1
     ],
@@ -334,16 +350,16 @@
   "card:RADI07883": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA21567_00-0000000000000000_SLAVI16014_ASTRO BOT_1.jpg",
     "position": [
-      50,
-      0,
-      1
+      50.322,
+      20.909,
+      1.42
     ],
     "wallpaper_sha": "0c75ea3ab648c201d5f54dd15c45fcfd076cd73f"
   },
   "card:RADI08708": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA13197_00-STELLARBLADE0000_SLAVI18034_Stellar Blade_1.jpg",
     "position": [
-      50,
+      46.295,
       0,
       1
     ],
@@ -352,16 +368,32 @@
   "card:RADI08921": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA04540_00-RONINFULLGAME001_SLAVI18545_Rise of the Ronin_1.jpg",
     "position": [
-      50,
-      0,
-      1
+      50.139,
+      98.693,
+      1.51
     ],
     "wallpaper_sha": "f11873cb8ec8011c700e00b0f9f48469be14c867"
+  },
+  "card:RADI09199": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA06016_00-HELLDIVERS200000_SLAVI19175_HELLDIVERS 2_1.jpg",
+    "position": [
+      50.497,
+      85.419,
+      1.58
+    ]
+  },
+  "card:RADI09301": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA10249_00-THELASTOFUSPART2_SLAVI00002_The Last of Us Part II_1.jpg",
+    "position": [
+      62.428,
+      0,
+      1
+    ]
   },
   "card:RADI09797": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA08338_00-MARVELSPIDERMAN2_SLAVI20663_Marvel’s Spider-Man 2_1.jpg",
     "position": [
-      50,
+      58.548,
       0,
       1
     ],
@@ -391,19 +423,51 @@
       1.38
     ]
   },
+  "card:RADI11162": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA08330_00-GOWRAGNAROK00000_SLAVI00251_God of War Ragnarök_1.jpg",
+    "position": [
+      63.296,
+      57.949,
+      1.13
+    ]
+  },
   "card:RADI11419": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA07642_00-THELASTOFUSPART1_SLAVI24693_The Last of Us Part I_1.jpg",
     "position": [
-      50,
-      0,
-      1
+      61.165,
+      70.0,
+      1.05
     ],
     "wallpaper_sha": "d4419e75b5d3d5000a2293dff189d35fdbfbbfbd"
+  },
+  "card:RADI11827": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9001-PPSA01316_00-GT7STD0000000PS5_SLAVI25771_Gran Turismo 7_1.jpg",
+    "position": [
+      11.266,
+      0,
+      1.18
+    ]
+  },
+  "card:RADI11879": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA01521_00-FORBIDDENWESTPS5_SLAVI00008_Horizon Forbidden West_1.jpg",
+    "position": [
+      62.16,
+      91.249,
+      1.59
+    ]
   },
   "card:RADI12395": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-PPSA01532_00-GAME000000000000_SLAVI00517_Assassin's Creed Valhalla_1.jpg",
     "position": [
       80.745,
+      0,
+      1
+    ]
+  },
+  "card:RADI12407": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA01417_00-MARVELSSMMORALES_SLAVI00343_Marvel's Spider-Man Miles Morales PS4 & PS5_1.jpg",
+    "position": [
+      75.024,
       0,
       1
     ]
@@ -414,6 +478,14 @@
       75.34,
       10.088,
       1.38
+    ]
+  },
+  "card:RADI12646": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA13427_00-HORIZONREMASTER1_SLAVI28021_Horizon Zero Dawn Remastered_1.jpg",
+    "position": [
+      58.565,
+      0,
+      1
     ]
   },
   "card:RADI13258": {
@@ -453,6 +525,22 @@
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA12042_00-GAME000000000000_SLAVI01322_Assassin's Creed Odyssey_1.jpg",
     "position": [
       69.637,
+      0,
+      1
+    ]
+  },
+  "card:RADI15273": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA07410_00-0000000GODOFWARN_SLAVI34136_God of War_1.jpg",
+    "position": [
+      73.349,
+      65.714,
+      1.14
+    ]
+  },
+  "card:RADI15411": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA12605_00-DEATHSTRAND00001_SLAVI18230_DEATH STRANDING_1.jpg",
+    "position": [
+      74.521,
       0,
       1
     ]
