@@ -684,6 +684,15 @@
       1.22
     ]
   },
+  "card:RADI15168": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA08476_00-LEGOMARVELSH2001_SLAVI00264_LEGO Marvel Super Heroes 2_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "67cbfde521738571b15266907d6ae0cb7d4059ab"
+  },
   "card:RADI15173": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4064-CUSA10870_00-OVERCOOKED200000_SLAVI00359_Overcooked! 2_1.jpg",
     "position": [
