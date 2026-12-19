@@ -1,0 +1,28 @@
+{
+  "path": "data_psstore/delete_date/posts/8c6d5d637d92a83eaf746bfe/2026-12-19_07-38-29-666ef720d4f44f58badfec935811b23a.json",
+  "archived_at": "2026-12-19T07:38:29.987463+03:00",
+  "position": 0,
+  "document": {
+    "path": "data_psstore/posts/2026-12-02_04-31-43-edf88948/data.json",
+    "rows": [
+      {
+        "title": "",
+        "text": "",
+        "date": "2026-12-02",
+        "signature": "",
+        "images": [],
+        "createdAt": "2026-12-02T04:31:43.673597+03:00"
+      }
+    ],
+    "format": "json",
+    "headers": [],
+    "metadata": [],
+    "container": "single",
+    "sha": "",
+    "local_source": "",
+    "baseline": "",
+    "assets": {}
+  },
+  "sha": "",
+  "unpublished": true
+}
