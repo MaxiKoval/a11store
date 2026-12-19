@@ -309,6 +309,15 @@
     ],
     "wallpaper_sha": "89a94fee162046ac18f3e99f7fed6ec4790c4009"
   },
+  "card:RADI02298": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP1018-PPSA16833_00-LEGOBATMAN000000_SLAVI04055_LEGO Batman Legacy of the Dark Knight_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "b508d52f19aced5f965c3af5d1352ac56c90401d"
+  },
   "card:RADI02411": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP8253-PPSA16384_00-SMGDARKPICTURESE_SLAVI04279_Directive 8020_1.jpg",
     "position": [
