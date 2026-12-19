@@ -554,6 +554,15 @@
       1.38
     ]
   },
+  "card:RADI10648": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4433-PPSA05510_00-1296939562310362_SLAVI02655_Minecraft Legends_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "5e453f0953c71e35df44479e8934cfacc8071e4e"
+  },
   "card:RADI10669": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0096-PPSA05588_00-7908299961189016_SLAVI23423_Hellpoint_1.jpg",
     "position": [
