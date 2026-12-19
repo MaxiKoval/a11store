@@ -32,6 +32,14 @@
       1
     ]
   },
+  "card:RADI00070": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA00044_00-LEGOMARVEL000000_SLAVI00130_LEGO Marvel Super Heroes_1.jpg",
+    "position": [
+      81.407,
+      0,
+      1
+    ]
+  },
   "card:RADI00072": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA00556_00-THELASTOFUS00000_SLAVI00132_The Last of Us Remastered_1.jpg",
     "position": [
@@ -64,6 +72,14 @@
       1
     ]
   },
+  "card:RADI00200": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0002-CUSA01765_00-PROTOTYPE0022014_SLAVI04497_Prototype2_1.jpg",
+    "position": [
+      91.483,
+      0,
+      1
+    ]
+  },
   "card:RADI00214": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA00109_00-000000TOMBRAIDER_SLAVI00350_Tomb Raider Definitive Edition_1.jpg",
     "position": [
@@ -72,10 +88,34 @@
       1
     ]
   },
+  "card:RADI00269": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4433-CUSA18797_00-DUNGEONSPS400000_SLAVI00399_Minecraft Dungeons_1.jpg",
+    "position": [
+      86.445,
+      0,
+      1
+    ]
+  },
   "card:RADI00276": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA05716_00-RISEOFTOMBRAIDER_SLAVI00407_Rise of the Tomb Raider 20 Year Celebration_1.jpg",
     "position": [
       82.059,
+      0,
+      1
+    ]
+  },
+  "card:RADI00394": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA05459_00-INJUSTICE2000000_SLAVI02660_Injustice 2 - Standard Edition_1.jpg",
+    "position": [
+      80.567,
+      0,
+      1
+    ]
+  },
+  "card:RADI00415": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4040-PPSA01951_00-CONTROLUEPS50000_SLAVI00627_CONTROL Ultimate Edition_1.jpg",
+    "position": [
+      54.367,
       0,
       1
     ]
@@ -144,6 +184,14 @@
       1
     ]
   },
+  "card:RADI00679": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA16206_00-MIMVRGAME0000001_SLAVI01089_Marvel's Iron Man VR_1.jpg",
+    "position": [
+      65.955,
+      0,
+      1
+    ]
+  },
   "card:RADI00719": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA00970_00-MORTALKOMBATX000_SLAVI00149_Mortal Kombat X_1.jpg",
     "position": [
@@ -185,12 +233,28 @@
       1.4
     ]
   },
+  "card:RADI00913": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4062-CUSA01106_00-DIGISAINTSROW4NG_SLAVI01774_Saints Row IV Re-Elected_1.jpg",
+    "position": [
+      84.094,
+      0,
+      1
+    ]
+  },
   "card:RADI00926": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0102-CUSA07343_00-SLES503060000001_SLAVI01527_Resident Evil Code Veronica X_1.jpg",
     "position": [
       79.56,
       100,
       1.16
+    ]
+  },
+  "card:RADI00931": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0101-CUSA01154_00-MAINGAME00000000_SLAVI01532_Metal Gear Solid V The Phantom Pain_1.jpg",
+    "position": [
+      72.001,
+      0,
+      1
     ]
   },
   "card:RADI00987": {
@@ -217,6 +281,14 @@
       1
     ]
   },
+  "card:RADI01070": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0102-CUSA04543_00-UMVC3FULLGAME000_SLAVI01768_ULTIMATE MARVEL VS. CAPCOM 3_1.jpg",
+    "position": [
+      10.699,
+      0,
+      1
+    ]
+  },
   "card:RADI01136": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA05625_00-GAMEACEMPIRE0000_SLAVI01898_Assassin's Creed Origins_1.jpg",
     "position": [
@@ -233,6 +305,14 @@
       1
     ],
     "wallpaper_sha": "02e98a093764e72344fe89756125b40d18314808"
+  },
+  "card:RADI01459": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0281-PPSA04790_00-MIRACULOUS000000_SLAVI06523_Miraculous Rise of the Sphinx_1.jpg",
+    "position": [
+      75.696,
+      0,
+      1
+    ]
   },
   "card:RADI01461": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA04893_00-ACLEGACYHD000000_SLAVI02524_Assassin’s Creed The Ezio Collection_1.jpg",
@@ -264,6 +344,14 @@
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4133-PPSA03544_00-ALIENSFIRETEAMEU_SLAVI02862_Aliens Fireteam Elite PS4 & PS5_1.jpg",
     "position": [
       75.024,
+      0,
+      1
+    ]
+  },
+  "card:RADI01655": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-PPSA01750_00-DXM0000000000001_SLAVI02872_Marvel's Guardians of the Galaxy PS4 & PS5_1.jpg",
+    "position": [
+      60.917,
       0,
       1
     ]
@@ -309,12 +397,20 @@
     ],
     "wallpaper_sha": "89a94fee162046ac18f3e99f7fed6ec4790c4009"
   },
+  "card:RADI02210": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA00051_00-INJUSTICEULTIMAT_SLAVI24345_Injustice Gods Among Us Ultimate Edition_1.jpg",
+    "position": [
+      100,
+      100,
+      1.09
+    ]
+  },
   "card:RADI02298": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP1018-PPSA16833_00-LEGOBATMAN000000_SLAVI04055_LEGO Batman Legacy of the Dark Knight_1.jpg",
     "position": [
-      50,
+      50.0,
       0,
-      1
+      1.62
     ],
     "wallpaper_sha": "b508d52f19aced5f965c3af5d1352ac56c90401d"
   },
@@ -322,6 +418,14 @@
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP8253-PPSA16384_00-SMGDARKPICTURESE_SLAVI04279_Directive 8020_1.jpg",
     "position": [
       77.376,
+      0,
+      1
+    ]
+  },
+  "card:RADI02435": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0101-CUSA00211_00-MAINGAME00000000_SLAVI06532_Metal Gear Solid V Ground Zeroes_1.jpg",
+    "position": [
+      73.513,
       0,
       1
     ]
@@ -368,6 +472,14 @@
     ],
     "wallpaper_sha": "89540ada7de4530f0ca3d7d207a1f925b221e09a"
   },
+  "card:RADI03387": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA05340_00-ARKHAMVRLT000000_SLAVI06153_Batman Arkham VR_1.jpg",
+    "position": [
+      44.122,
+      0,
+      1
+    ]
+  },
   "card:RADI03413": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP9000-PPSA28997_00-SONSOFSPARTAPS50_SLAVI06184_God of War Sons of Sparta_1.jpg",
     "position": [
@@ -376,6 +488,14 @@
       1
     ],
     "wallpaper_sha": "816bf555a003fc947d14ee6bbae85b6fa9560de9"
+  },
+  "card:RADI03847": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4034-CUSA05717_00-88HEROES00000000_SLAVI09022_88 Heroes_1.jpg",
+    "position": [
+      43.954,
+      0,
+      1
+    ]
   },
   "card:RADI04184": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-PPSA05921_00-SMGDARKPICTURESD_SLAVI01775_The Dark Pictures Anthology The Devil in Me PS4 & PS5_1.jpg",
@@ -461,6 +581,22 @@
       1.52
     ]
   },
+  "card:RADI07484": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-CUSA07623_00-BUILDVERSION1000_SLAVI16455_Chroma Squad_1.jpg",
+    "position": [
+      88.628,
+      0,
+      1
+    ]
+  },
+  "card:RADI07569": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-PPSA15210_00-DRAGONBALLSPARK0_SLAVI15256_DRAGON BALL Sparking! ZERO_1.jpg",
+    "position": [
+      74.521,
+      0,
+      1
+    ]
+  },
   "card:RADI07883": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA21567_00-0000000000000000_SLAVI16014_ASTRO BOT_1.jpg",
     "position": [
@@ -469,6 +605,14 @@
       1.42
     ],
     "wallpaper_sha": "0c75ea3ab648c201d5f54dd15c45fcfd076cd73f"
+  },
+  "card:RADI08515": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP8923-PPSA16244_00-CAPES000000EUPS5_SLAVI15674_Capes_1.jpg",
+    "position": [
+      76.032,
+      0,
+      1
+    ]
   },
   "card:RADI08708": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA13197_00-STELLARBLADE0000_SLAVI18034_Stellar Blade_1.jpg",
@@ -507,7 +651,7 @@
   "card:RADI09237": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-PPSA03913_00-SUICIDESQUADKTJL_SLAVI19297_Suicide Squad Kill the Justice League_1.jpg",
     "position": [
-      50,
+      62.043,
       0,
       1
     ],
@@ -538,6 +682,14 @@
       1
     ]
   },
+  "card:RADI09926": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-PPSA09452_00-STRASHDXEPS50001_SLAVI20987_Infinity Strash DRAGON QUEST The Adventure of Dai - Digital Deluxe Edition PS4 & PS5_1.jpg",
+    "position": [
+      85.269,
+      0,
+      1
+    ]
+  },
   "card:RADI10045": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3383-PPSA14002_00-0872837811678079_SLAVI21309_Baldur's Gate 3_1.jpg",
     "position": [
@@ -554,10 +706,34 @@
       1.38
     ]
   },
+  "card:RADI10340": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA04943_00-GRAVITYRUSH20000_SLAVI05907_Gravity Rush 2_1.jpg",
+    "position": [
+      88.125,
+      0,
+      1
+    ]
+  },
+  "card:RADI10526": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4899-PPSA09339_00-FUGA200000000000_SLAVI21788_Fuga Melodies of Steel 2_1.jpg",
+    "position": [
+      100,
+      0,
+      1
+    ]
+  },
+  "card:RADI10540": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA01468_00-MARVELSSPIDERMAN_SLAVI22496_Marvel's Spider-Man Remastered_1.jpg",
+    "position": [
+      57.558,
+      0,
+      1
+    ]
+  },
   "card:RADI10648": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4433-PPSA05510_00-1296939562310362_SLAVI02655_Minecraft Legends_1.jpg",
     "position": [
-      50,
+      51.176,
       0,
       1
     ],
@@ -595,6 +771,30 @@
       1.13
     ]
   },
+  "card:RADI11243": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-PPSA07257_00-GOTHAMKNIGHTS000_SLAVI24189_Gotham Knights_1.jpg",
+    "position": [
+      63.1,
+      0,
+      1
+    ]
+  },
+  "card:RADI11245": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0177-PPSA05110_00-P5RGAME000000000_SLAVI24192_Persona 5 Royal_1.jpg",
+    "position": [
+      82.582,
+      0,
+      1
+    ]
+  },
+  "card:RADI11403": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA12025_00-KINGDOMHEARTSX30_SLAVI25161_KINGDOM HEARTS III_1.jpg",
+    "position": [
+      71.33,
+      0,
+      1
+    ]
+  },
   "card:RADI11419": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA07642_00-THELASTOFUSPART1_SLAVI24693_The Last of Us Part I_1.jpg",
     "position": [
@@ -628,6 +828,14 @@
       1
     ]
   },
+  "card:RADI12385": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-PPSA01509_00-GAME000000000000_SLAVI24148_Immortals Fenyx Rising PS4 & PS5_1.jpg",
+    "position": [
+      81.284,
+      0,
+      1.1
+    ]
+  },
   "card:RADI12395": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-PPSA01532_00-GAME000000000000_SLAVI00517_Assassin's Creed Valhalla_1.jpg",
     "position": [
@@ -639,7 +847,7 @@
   "card:RADI12407": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA01417_00-MARVELSSMMORALES_SLAVI00343_Marvel's Spider-Man Miles Morales PS4 & PS5_1.jpg",
     "position": [
-      75.024,
+      75.192,
       0,
       1
     ]
@@ -660,6 +868,14 @@
       1
     ]
   },
+  "card:RADI12492": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-PPSA27502_00-OPPW4EUHDDGAME00_SLAVI01646_ONE PIECE PIRATE WARRIORS 4_1.jpg",
+    "position": [
+      65.283,
+      0,
+      1
+    ]
+  },
   "card:RADI12493": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1003-PPSA01982_00-DOOM05PS50000000_SLAVI27617_DOOM Eternal - PS5 Upgrade_1.jpg",
     "position": [
@@ -668,10 +884,34 @@
       1.14
     ]
   },
+  "card:RADI12508": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-PPSA08083_00-ATREMASTER001PS5_SLAVI04020_DRAGON BALL Z KAKAROT PS4 & PS5_1.jpg",
+    "position": [
+      87.621,
+      0,
+      1
+    ]
+  },
   "card:RADI12646": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA13427_00-HORIZONREMASTER1_SLAVI28021_Horizon Zero Dawn Remastered_1.jpg",
     "position": [
       58.565,
+      0,
+      1
+    ]
+  },
+  "card:RADI12890": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3295-PPSA34904_00-0299269811056549_SLAVI30667_The Boys_1.jpg",
+    "position": [
+      4.654,
+      0,
+      1.28
+    ]
+  },
+  "card:RADI13144": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4899-PPSA03703_00-FUGA000000000000_SLAVI21787_Fuga Melodies of Steel_1.jpg",
+    "position": [
+      43.282,
       0,
       1
     ]
@@ -684,10 +924,34 @@
       1.22
     ]
   },
+  "card:RADI13337": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1001-PPSA03603_00-MMSLEGENDARY0000_SLAVI29687_Marvel's Midnight Suns Legendary Edition for PS5_1.jpg",
+    "position": [
+      66.627,
+      0,
+      1
+    ]
+  },
+  "card:RADI13412": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4492-PPSA07577_00-NOMOREHEROES3002_SLAVI28574_No More Heroes 3_1.jpg",
+    "position": [
+      55.71,
+      0,
+      1
+    ]
+  },
+  "card:RADI15155": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA00004_00-SECONDSONSHIP000_SLAVI00003_inFAMOUS Second Son_1.jpg",
+    "position": [
+      72.673,
+      0,
+      1
+    ]
+  },
   "card:RADI15168": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA08476_00-LEGOMARVELSH2001_SLAVI00264_LEGO Marvel Super Heroes 2_1.jpg",
     "position": [
-      50,
+      70.322,
       0,
       1
     ],
@@ -726,14 +990,30 @@
       1
     ]
   },
+  "card:RADI15207": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-CUSA16264_00-ONEPUNCHMAN0000E_SLAVI05439_ONE PUNCH MAN A HERO NOBODY KNOWS_1.jpg",
+    "position": [
+      85.437,
+      0,
+      1
+    ]
+  },
   "card:RADI15209": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-CUSA02122_00-LEGOMARVELAVENGE_SLAVI01894_LEGO Marvel's Avengers_1.jpg",
     "position": [
-      50,
+      84.046,
       0,
       1
     ],
     "wallpaper_sha": "9a98d3886e0b2fa7b39e3a46f86f06663258861d"
+  },
+  "card:RADI15224": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA04323_00-SOUTHPARKTFBW000_SLAVI07586_South Park The Fractured but Whole_1.jpg",
+    "position": [
+      59.909,
+      0,
+      1
+    ]
   },
   "card:RADI15242": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0177-CUSA00362_00-ALIENISOLATIONP4_SLAVI02763_Alien Isolation_1.jpg",
@@ -759,10 +1039,26 @@
       1
     ]
   },
+  "card:RADI15410": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA02694_00-DQHGAME000000000_SLAVI19269_DRAGON QUEST HEROES_1.jpg",
+    "position": [
+      79.895,
+      0,
+      1
+    ]
+  },
   "card:RADI15411": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA12605_00-DEATHSTRAND00001_SLAVI18230_DEATH STRANDING_1.jpg",
     "position": [
       74.521,
+      0,
+      1
+    ]
+  },
+  "card:RADI15468": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-CUSA16171_00-HEROGAME00000000_SLAVI27795_MY HERO ONE'S JUSTICE 2_1.jpg",
+    "position": [
+      87.453,
       0,
       1
     ]
@@ -804,7 +1100,7 @@
   "list:[\"folder:Супергерои\",\"Batman: Arkham Knight\",\"CUSA00135\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/concept/200472\",\"\"]": {
     "artwork": "data_psstore/data_structure/carousel-artwork/697e79b444eb2d664084567580ce28104c22a5bacd7070a08186a4c67d41beec.webp",
     "position": [
-      50,
+      6.831,
       0,
       1
     ],
@@ -813,7 +1109,7 @@
   "list:[\"folder:Супергерои\",\"Batman: Return to Arkham\",\"CUSA04607\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/concept/216064\",\"\"]": {
     "artwork": "data_psstore/data_structure/carousel-artwork/e99978ee74943c7504819093976418400c605946f9f6d2dcbb736879dfde2c5d.webp",
     "position": [
-      50,
+      53.191,
       0,
       1
     ],
@@ -824,7 +1120,7 @@
     "position": [
       50,
       0,
-      1
+      1.05
     ],
     "wallpaper_sha": "9403f77c6b4af32c4f332ceab9e8ee7cf15b8a3d"
   }
