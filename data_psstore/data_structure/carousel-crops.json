@@ -800,5 +800,14 @@
       1
     ],
     "wallpaper_sha": "d7b7afbb825c302f51f9bab75a1c86b2b00735f9"
+  },
+  "list:[\"folder:Супергерои\",\"Marvel vs. Capcom: Infinite\",\"CUSA06380\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/concept/224890\",\"\"]": {
+    "artwork": "data_psstore/data_structure/carousel-artwork/8f50f6fc5495a5145b1d6cc7b8cf9a80f547f61b93ace22973ae1f0643393c19.webp",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "9403f77c6b4af32c4f332ceab9e8ee7cf15b8a3d"
   }
 }
