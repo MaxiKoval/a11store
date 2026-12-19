@@ -773,5 +773,14 @@
       1
     ],
     "wallpaper_sha": "590e55d7891403e5ca5c139fc61629bc25316157"
+  },
+  "list:[\"folder:Супергерои\",\"Batman: Return to Arkham\",\"CUSA04607\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/concept/216064\",\"\"]": {
+    "artwork": "data_psstore/data_structure/carousel-artwork/e99978ee74943c7504819093976418400c605946f9f6d2dcbb736879dfde2c5d.webp",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "d7b7afbb825c302f51f9bab75a1c86b2b00735f9"
   }
 }
