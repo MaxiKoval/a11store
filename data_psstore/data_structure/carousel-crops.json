@@ -801,6 +801,15 @@
     ],
     "wallpaper_sha": "590e55d7891403e5ca5c139fc61629bc25316157"
   },
+  "list:[\"folder:Супергерои\",\"Batman: Arkham Knight\",\"CUSA00135\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/concept/200472\",\"\"]": {
+    "artwork": "data_psstore/data_structure/carousel-artwork/697e79b444eb2d664084567580ce28104c22a5bacd7070a08186a4c67d41beec.webp",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "23c79981603588703253bc38dda31da9a605276f"
+  },
   "list:[\"folder:Супергерои\",\"Batman: Return to Arkham\",\"CUSA04607\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/concept/216064\",\"\"]": {
     "artwork": "data_psstore/data_structure/carousel-artwork/e99978ee74943c7504819093976418400c605946f9f6d2dcbb736879dfde2c5d.webp",
     "position": [
