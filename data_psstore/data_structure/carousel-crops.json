@@ -251,6 +251,15 @@
     ],
     "wallpaper_sha": "bcd201386dbbe8b8f4c0e12cf7c329217bf747b1"
   },
+  "card:RADI01553": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_JP9000-PPSA15595_00-MTFS000000000000_SLAVI02675_MARVEL Tōkon Fighting Souls_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "3a608108a7d57ec814d555ffb14b8cbf4325456a"
+  },
   "card:RADI01646": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4133-PPSA03544_00-ALIENSFIRETEAMEU_SLAVI02862_Aliens Fireteam Elite PS4 & PS5_1.jpg",
     "position": [
