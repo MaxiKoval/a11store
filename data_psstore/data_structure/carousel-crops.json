@@ -56,6 +56,14 @@
       1
     ]
   },
+  "card:RADI00184": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP6713-PPSA06390_00-SYSTSHOCKREPS5EU_SLAVI17706_System Shock_1.jpg",
+    "position": [
+      76.2,
+      0,
+      1
+    ]
+  },
   "card:RADI00214": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA00109_00-000000TOMBRAIDER_SLAVI00350_Tomb Raider Definitive Edition_1.jpg",
     "position": [
@@ -68,6 +76,14 @@
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA05716_00-RISEOFTOMBRAIDER_SLAVI00407_Rise of the Tomb Raider 20 Year Celebration_1.jpg",
     "position": [
       82.059,
+      0,
+      1
+    ]
+  },
+  "card:RADI00459": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1833-CUSA15398_00-MOONSOFMADNESS01_SLAVI05555_Moons of Madness_1.jpg",
+    "position": [
+      13.051,
       0,
       1
     ]
@@ -86,6 +102,14 @@
       78.364,
       0,
       1
+    ]
+  },
+  "card:RADI00589": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1188-CUSA03200_00-HPL3SOMAGAME2015_SLAVI01324_SOMA_1.jpg",
+    "position": [
+      94.842,
+      0,
+      1.0
     ]
   },
   "card:RADI00598": {
@@ -169,12 +193,28 @@
       1.16
     ]
   },
+  "card:RADI00987": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3717-CUSA34423_00-SIGNALIS0000004E_SLAVI31846_SIGNALIS_1.jpg",
+    "position": [
+      79.055,
+      0,
+      1
+    ]
+  },
   "card:RADI01049": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP2015-CUSA14537_00-CASTLECRASHERSEU_SLAVI15870_Castle Crashers Remastered_1.jpg",
     "position": [
       72.19,
       84.722,
       1.22
+    ]
+  },
+  "card:RADI01055": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0290-PPSA06517_00-RISKOFRAIN2SIEE0_SLAVI02021_Risk of Rain 2_1.jpg",
+    "position": [
+      79.727,
+      0,
+      1
     ]
   },
   "card:RADI01136": {
@@ -211,6 +251,22 @@
     ],
     "wallpaper_sha": "bcd201386dbbe8b8f4c0e12cf7c329217bf747b1"
   },
+  "card:RADI01646": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4133-PPSA03544_00-ALIENSFIRETEAMEU_SLAVI02862_Aliens Fireteam Elite PS4 & PS5_1.jpg",
+    "position": [
+      75.024,
+      0,
+      1
+    ]
+  },
+  "card:RADI01694": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3643-PPSA13287_00-0897392781541524_SLAVI03799_CARRION_1.jpg",
+    "position": [
+      52.855,
+      0,
+      1
+    ]
+  },
   "card:RADI01819": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA00435_00-ACBFDLCSPSA00001_SLAVI07331_Assassin's Creed Freedom Cry_1.jpg",
     "position": [
@@ -227,6 +283,14 @@
       1
     ]
   },
+  "card:RADI02014": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3643-CUSA09849_00-OBSERVATION00000_SLAVI04142_Observation_1.jpg",
+    "position": [
+      95.01,
+      0,
+      1
+    ]
+  },
   "card:RADI02202": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-CUSA01329_00-ACCHRONICLESEP01_SLAVI13046_Assassin's Creed Chronicles China_1.png",
     "position": [
@@ -235,6 +299,14 @@
       1
     ],
     "wallpaper_sha": "89a94fee162046ac18f3e99f7fed6ec4790c4009"
+  },
+  "card:RADI02411": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP8253-PPSA16384_00-SMGDARKPICTURESE_SLAVI04279_Directive 8020_1.jpg",
+    "position": [
+      77.376,
+      0,
+      1
+    ]
   },
   "card:RADI02495": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3643-CUSA05773_00-0000000000000SSC_SLAVI05665_Serious Sam Collection_1.jpg",
@@ -248,6 +320,14 @@
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA07631_00-SAROS00000000000_SLAVI04509_SAROS_1.jpg",
     "position": [
       86.781,
+      0,
+      1
+    ]
+  },
+  "card:RADI02653": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_UP0102-PPSA02530_00-PRAGMATA00000000_SLAVI04748_PRAGMATA_1.jpg",
+    "position": [
+      92.491,
       0,
       1
     ]
@@ -283,6 +363,14 @@
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0700-PPSA05921_00-SMGDARKPICTURESD_SLAVI01775_The Dark Pictures Anthology The Devil in Me PS4 & PS5_1.jpg",
     "position": [
       76.743,
+      0,
+      1
+    ]
+  },
+  "card:RADI05148": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4176-PPSA24096_00-TITAN00000000000_SLAVI09520_Cronos The New Dawn_1.jpg",
+    "position": [
+      77.04,
       0,
       1
     ]
@@ -373,6 +461,14 @@
     ],
     "wallpaper_sha": "a3a85d65b2a064f5415aff1c1ad1ec0f93645e28"
   },
+  "card:RADI08885": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP3385-PPSA18978_00-0893622120047131_SLAVI18454_Stasis Bone Totem_1.jpg",
+    "position": [
+      69.65,
+      0,
+      1
+    ]
+  },
   "card:RADI08921": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA04540_00-RONINFULLGAME001_SLAVI18545_Rise of the Ronin_1.jpg",
     "position": [
@@ -431,6 +527,30 @@
       1.38
     ]
   },
+  "card:RADI10669": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0096-PPSA05588_00-7908299961189016_SLAVI23423_Hellpoint_1.jpg",
+    "position": [
+      96.186,
+      0,
+      1
+    ]
+  },
+  "card:RADI10934": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0006-PPSA03846_00-BEYONDPS5GAME000_SLAVI23521_Dead Space_1.jpg",
+    "position": [
+      84.262,
+      0,
+      1
+    ]
+  },
+  "card:RADI11066": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP5262-PPSA03352_00-9436657797426872_SLAVI08522_The Callisto Protocol PS5_1.jpg",
+    "position": [
+      87.621,
+      0,
+      1
+    ]
+  },
   "card:RADI11162": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA08330_00-GOWRAGNAROK00000_SLAVI00251_God of War Ragnarök_1.jpg",
     "position": [
@@ -464,6 +584,14 @@
       1.59
     ]
   },
+  "card:RADI12261": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-PPSA01285_00-RETURNALGAME0001_SLAVI27033_Returnal_1.jpg",
+    "position": [
+      92.323,
+      0,
+      1
+    ]
+  },
   "card:RADI12395": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0001-PPSA01532_00-GAME000000000000_SLAVI00517_Assassin's Creed Valhalla_1.jpg",
     "position": [
@@ -486,6 +614,22 @@
       75.34,
       10.088,
       1.38
+    ]
+  },
+  "card:RADI12486": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP4382-PPSA04138_00-DUTMPS5000000000_SLAVI04966_Deliver Us The Moon PS4 & PS5_1.jpg",
+    "position": [
+      78.887,
+      0,
+      1
+    ]
+  },
+  "card:RADI12493": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1003-PPSA01982_00-DOOM05PS50000000_SLAVI27617_DOOM Eternal - PS5 Upgrade_1.jpg",
+    "position": [
+      61.85,
+      100,
+      1.14
     ]
   },
   "card:RADI12646": {
@@ -537,12 +681,28 @@
       1
     ]
   },
+  "card:RADI15242": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0177-CUSA00362_00-ALIENISOLATIONP4_SLAVI02763_Alien Isolation_1.jpg",
+    "position": [
+      100,
+      0,
+      1
+    ]
+  },
   "card:RADI15273": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA07410_00-0000000GODOFWARN_SLAVI34136_God of War_1.jpg",
     "position": [
       73.349,
       65.714,
       1.14
+    ]
+  },
+  "card:RADI15276": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1001-CUSA04530_00-XCOM200000000000_SLAVI04247_XCOM 2_1.jpg",
+    "position": [
+      82.75,
+      0,
+      1
     ]
   },
   "card:RADI15411": {
