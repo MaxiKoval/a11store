@@ -504,6 +504,15 @@
       1.58
     ]
   },
+  "card:RADI09237": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP1018-PPSA03913_00-SUICIDESQUADKTJL_SLAVI19297_Suicide Squad Kill the Justice League_1.jpg",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "f3868e5abb9647b079a4a10591a4349d86078e13"
+  },
   "card:RADI09301": {
     "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP9000-CUSA10249_00-THELASTOFUSPART2_SLAVI00002_The Last of Us Part II_1.jpg",
     "position": [
