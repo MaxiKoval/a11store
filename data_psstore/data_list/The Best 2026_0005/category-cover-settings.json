@@ -1,0 +1,380 @@
+{
+  "nativeProject": {
+    "schema": "a11-native-graphics",
+    "version": 1,
+    "active": 0,
+    "canvases": [
+      {
+        "id": "cover-1",
+        "name": "Соты",
+        "width": 1600,
+        "height": 1600,
+        "background": "#352729",
+        "layers": [
+          {
+            "id": "31db7762a4bb",
+            "kind": "hex",
+            "name": "Соты",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 65,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "layout": "database",
+            "cell_width": 307.69,
+            "cells": {
+              "9": {
+                "src": "assets/native-66a2e8564c48f5949e8716c5b63df53fea430fd7dbd9d1b819076b698f897948.jpg",
+                "zoom": 2.29202,
+                "pan_x": -0.99267,
+                "pan_y": 0.875
+              },
+              "6": {
+                "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": -0.99325
+              },
+              "14": {
+                "src": "assets/native-2e917d63c6f5b8717efa6826cbeecd6ca4d008787e80ef80bec2ce0cf1564a12.jpg",
+                "zoom": 1.62889,
+                "pan_x": 0.0,
+                "pan_y": -0.91873
+              },
+              "5": {
+                "src": "assets/native-c7788cbb72073c9746b87ae009d6be2266247259391bd00a6bb74c09a67e47df.jpg",
+                "zoom": 2.29202,
+                "pan_x": 0.77084,
+                "pan_y": -0.77454
+              },
+              "13": {
+                "src": "assets/native-465af16acb4811089d41b8459a69ef2593ec01ae030dcc1be0dc970c5d1b8650.jpg",
+                "zoom": 1.05,
+                "pan_x": 0.0,
+                "pan_y": 0.63601
+              },
+              "10": {
+                "src": "assets/native-1364bb93bbccf4250991432987106ea2167666a370df64384a4a26dc052a60e5.jpg",
+                "zoom": 2.07893,
+                "pan_x": 0.0,
+                "pan_y": 0.95289
+              },
+              "1": {
+                "src": "assets/native-55b03ba2f64011419488b67ed0c33418342d68c206806f1941cb3db26baca8a4.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": 0.83194
+              },
+              "17": {
+                "src": "assets/native-c24f1ec7f7f38ff28d60ca552d84f81a9a783103e9e45a42ca8b6af2db9c9c86.jpg",
+                "zoom": 1.71034,
+                "pan_x": 0.0,
+                "pan_y": -0.97446
+              },
+              "8": {
+                "src": "assets/native-20ce746403468c71f1a805ad717acff4df64eb78541f5521294105cdfabcd71b.jpg",
+                "zoom": 2.92526,
+                "pan_x": 0.0,
+                "pan_y": 0.96982
+              },
+              "7": {
+                "src": "assets/native-75652714d5bff874033582b055485cd8e85ee8acadc87622114b4ce92a4b8497.jpg",
+                "zoom": 2.52695,
+                "pan_x": 0.0,
+                "pan_y": -0.45315
+              },
+              "15": {
+                "src": "assets/native-a2cc10fdf6b65fca6266c8741d64b49797e296d9b48554d8ae25831f12c0d0f5.jpg",
+                "zoom": 1.47746,
+                "pan_x": 0.0,
+                "pan_y": 0.90086
+              },
+              "2": {
+                "src": "assets/native-ff87dfca7412cb61766188e5accd3661318786368c18560909ffb237d9341fbb.jpg",
+                "zoom": 2.52695,
+                "pan_x": -0.95926,
+                "pan_y": 1.0
+              },
+              "18": {
+                "src": "assets/native-08e12aadcbfd7aaf8f95d5e1adf2a62000776903f5ccac8b7254b48156b7acf3.jpg",
+                "zoom": 1.21551,
+                "pan_x": 0.0,
+                "pan_y": 1
+              },
+              "0": {
+                "src": "assets/native-7ba539fa9e215b805f2f1c91ab7c62e1b4551a981a3f17b3534e41570f8f1dd8.jpg",
+                "zoom": 1.3401,
+                "pan_x": 0.0,
+                "pan_y": -0.89186
+              },
+              "16": {
+                "src": "assets/native-9bad9e2709706564d1211525df6440f6effcdb1ed67f26b08acf422b5c3da236.jpg",
+                "zoom": 1.97993,
+                "pan_x": 0.0,
+                "pan_y": -0.97303
+              }
+            },
+            "gallery_auto": true,
+            "color": "#221b1c",
+            "outline": "#352729",
+            "outline_width": 5,
+            "outline_opacity": 1,
+            "background_saturation": 0,
+            "background_blur": 2,
+            "background_opacity": 0.11,
+            "background_tint": "#ffffff",
+            "background_tint_alpha": 0,
+            "background_blend": "multiply",
+            "collection_ranked": true,
+            "background_filter": true,
+            "outline_blend": "normal"
+          },
+          {
+            "id": "5de31f315428",
+            "kind": "shape",
+            "name": "Цветовой фильтр",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0.25,
+            "hidden": false,
+            "blend": "color",
+            "effects": {},
+            "color": "#8497ac",
+            "palette_filter": true
+          },
+          {
+            "id": "217350da8704",
+            "kind": "shape",
+            "name": "Фильтр основных сот",
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "rotation": 0,
+            "opacity": 0,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#8497ac",
+            "main_palette_filter": true
+          },
+          {
+            "id": "77ddbd897d0e",
+            "kind": "shape",
+            "name": "Плашка",
+            "x": 0,
+            "y": 65,
+            "w": 100,
+            "h": 35,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#352729",
+            "cover_role": "plate"
+          },
+          {
+            "id": "89f71611b03f",
+            "kind": "text",
+            "name": "Название",
+            "x": 4,
+            "y": 73.4,
+            "w": 92,
+            "h": 13.2,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "text": "THE BEST 2026",
+            "font_size": 112,
+            "bold": true,
+            "align": "center",
+            "color": "#ffffff",
+            "valign": "center",
+            "fit_text": true
+          },
+          {
+            "id": "07736357cc17",
+            "kind": "shape",
+            "name": "Полоска",
+            "x": 46,
+            "y": 87.2,
+            "w": 8,
+            "h": 1.1,
+            "rotation": 0,
+            "opacity": 1,
+            "hidden": false,
+            "blend": "normal",
+            "effects": {},
+            "color": "#e4c9cd",
+            "cover_role": "line"
+          }
+        ]
+      }
+    ],
+    "variants": [],
+    "gallery": [
+      {
+        "name": "Grand Theft Auto VI: Ultimate Edition",
+        "src": "assets/native-66a2e8564c48f5949e8716c5b63df53fea430fd7dbd9d1b819076b698f897948.jpg",
+        "game_id": "PPSA01547",
+        "popularity": 945.0,
+        "card_id": "RADI00179"
+      },
+      {
+        "name": "Resident Evil Requiem",
+        "src": "assets/native-47ddc027612714ecef2e0f431d3db259ba912411eb4ffc2ce2b1491b99eda6d8.jpg",
+        "game_id": "PPSA31246",
+        "popularity": 841.0,
+        "card_id": "RADI03210"
+      },
+      {
+        "name": "Phantom Blade Zero",
+        "src": "assets/native-2e917d63c6f5b8717efa6826cbeecd6ca4d008787e80ef80bec2ce0cf1564a12.jpg",
+        "game_id": "PPSA34579",
+        "popularity": 768.0,
+        "card_id": "RADI00487"
+      },
+      {
+        "name": "007 First Light - Издание Deluxe",
+        "src": "assets/native-c7788cbb72073c9746b87ae009d6be2266247259391bd00a6bb74c09a67e47df.jpg",
+        "game_id": "PPSA11386",
+        "popularity": 767.0,
+        "card_id": "RADI02250"
+      },
+      {
+        "name": "PRAGMATA",
+        "src": "assets/native-465af16acb4811089d41b8459a69ef2593ec01ae030dcc1be0dc970c5d1b8650.jpg",
+        "game_id": "PPSA02530",
+        "popularity": 754.0,
+        "card_id": "RADI02653"
+      },
+      {
+        "name": "Big Walk",
+        "src": "assets/native-1364bb93bbccf4250991432987106ea2167666a370df64384a4a26dc052a60e5.jpg",
+        "game_id": "PPSA33764",
+        "popularity": 730.0,
+        "card_id": "RADI01566"
+      },
+      {
+        "name": "Onimusha: Way of the Sword",
+        "src": "assets/native-55b03ba2f64011419488b67ed0c33418342d68c206806f1941cb3db26baca8a4.jpg",
+        "game_id": "PPSA27836",
+        "popularity": 730.0,
+        "card_id": "RADI01241"
+      },
+      {
+        "name": "The Blood of Dawnwalker",
+        "src": "assets/native-c24f1ec7f7f38ff28d60ca552d84f81a9a783103e9e45a42ca8b6af2db9c9c86.jpg",
+        "game_id": "PPSA28000",
+        "popularity": 698.0,
+        "card_id": "RADI01291"
+      },
+      {
+        "name": "CONTROL Resonant Digital Deluxe Edition",
+        "src": "assets/native-20ce746403468c71f1a805ad717acff4df64eb78541f5521294105cdfabcd71b.jpg",
+        "game_id": "PPSA34547",
+        "popularity": 686.0,
+        "card_id": "RADI00959"
+      },
+      {
+        "name": "SAROS Digital Deluxe Edition",
+        "src": "assets/native-75652714d5bff874033582b055485cd8e85ee8acadc87622114b4ce92a4b8497.jpg",
+        "game_id": "PPSA07631",
+        "popularity": 678.0,
+        "card_id": "RADI02527"
+      },
+      {
+        "name": "Cairn (делюкс-издание)",
+        "src": "assets/native-a2cc10fdf6b65fca6266c8741d64b49797e296d9b48554d8ae25831f12c0d0f5.jpg",
+        "game_id": "PPSA28769",
+        "popularity": 665.0,
+        "card_id": "RADI03557"
+      },
+      {
+        "name": "Hades II",
+        "src": "assets/native-ff87dfca7412cb61766188e5accd3661318786368c18560909ffb237d9341fbb.jpg",
+        "game_id": "PPSA36082",
+        "popularity": 661.0,
+        "card_id": "RADI02705"
+      },
+      {
+        "name": "Clive Barker's Hellraiser: Revival",
+        "src": "assets/native-08e12aadcbfd7aaf8f95d5e1adf2a62000776903f5ccac8b7254b48156b7acf3.jpg",
+        "game_id": "PPSA25642",
+        "popularity": 631.0,
+        "card_id": "RADI00765"
+      },
+      {
+        "name": "Mixtape",
+        "src": "assets/native-7ba539fa9e215b805f2f1c91ab7c62e1b4551a981a3f17b3534e41570f8f1dd8.jpg",
+        "game_id": "PPSA29453",
+        "popularity": 621.0,
+        "card_id": "RADI02421"
+      },
+      {
+        "name": "STAR WARS: Galactic Racer Deluxe-издание",
+        "src": "assets/native-9bad9e2709706564d1211525df6440f6effcdb1ed67f26b08acf422b5c3da236.jpg",
+        "game_id": "PPSA28416",
+        "popularity": 603.0,
+        "card_id": "RADI00819"
+      }
+    ],
+    "workspace": "#444444",
+    "palette_schemes": [
+      {
+        "version": 4,
+        "name": "Основной",
+        "background": "#352729",
+        "grid": "#352729",
+        "cell_background": "#221b1c",
+        "accent": "#e4c9cd"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 2",
+        "background": "#411f27",
+        "grid": "#411f27",
+        "cell_background": "#29171a",
+        "accent": "#fdbdc9"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 3",
+        "background": "#342538",
+        "grid": "#342538",
+        "cell_background": "#211a24",
+        "accent": "#e1c6ea"
+      },
+      {
+        "version": 4,
+        "name": "Вариант 4",
+        "background": "#2b2b2b",
+        "grid": "#2b2b2b",
+        "cell_background": "#1d1d1d",
+        "accent": "#d1d1d1"
+      }
+    ],
+    "active_palette": "Основной"
+  },
+  "savedAt": "2026-12-21T04:46:10.374118+00:00",
+  "schemaVersion": 1,
+  "workspaces": [
+    {
+      "id": "cover-1",
+      "name": "Соты",
+      "file": "The Best 2026.png",
+      "width": 1600,
+      "height": 1600
+    }
+  ]
+}
