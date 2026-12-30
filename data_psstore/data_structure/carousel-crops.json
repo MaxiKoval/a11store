@@ -1079,6 +1079,15 @@
       1
     ]
   },
+  "card:RADI16074": {
+    "artwork": "data_psstore/data_media/TR/wallpaper/wall_EP0082-CUSA27688_00-0299001029018095_SLAVI37931_Tomb Raider Definitive Survivor Trilogy_1.webp",
+    "position": [
+      50,
+      0,
+      1
+    ],
+    "wallpaper_sha": "95c05d4322faa573aa87d1718a0c08bb939d406a"
+  },
   "list:[\"folder:Assassin’s Creed\",\"Assassin's Creed Syndicate\",\"CUSA02376\",\"\",\"\",\"\",\"\",\"https://store.playstation.com/en-tr/product/EP0001-CUSA02376_00-ACVPOSTSTANDEURP\",\"\"]": {
     "artwork": "data_psstore/data_structure/carousel-artwork/220e00e903a39f15f34e09b8bdd88d1c908bb8ddf73df849f1715f33de8bb3d8.webp",
     "position": [
